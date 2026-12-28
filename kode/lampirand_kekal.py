@@ -21,7 +21,7 @@ def van_leer(a, b):
     return np.where(ab > 0, 2 * ab / np.where(ab > 0, a + b, 1.0), 0.0)
 
 def muscl(u, limiter):
-    """Nilai kiri dan kanan di x_{j+1/2} dari rekonstruksi linier."""
+    """Nilai kiri dan kanan di x_{j+1/2} dari rekonstruksi linear."""
     s = limiter(u - np.roll(u, 1), np.roll(u, -1) - u)
     ul = u + 0.5 * s                  # dari sel j
     ur = np.roll(u - 0.5 * s, -1)     # dari sel j + 1

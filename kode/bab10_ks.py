@@ -42,7 +42,7 @@ def pola_roll(shape, geseran, periodik=True):
     return J
 
 def laju_diskret(k, dx):
-    """Laju tumbuh mode cos(k x) untuk sistem PDB yang dilinierkan."""
+    """Laju tumbuh mode cos(k x) untuk sistem PDB yang dilinearkan."""
     s = np.sin(k * dx / 2)**2
     return 4 * s / dx**2 - 16 * s**2 / dx**4
 

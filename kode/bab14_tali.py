@@ -4,7 +4,7 @@ from scipy.sparse.linalg import LinearOperator, cg, eigsh, splu
 import matplotlib.pyplot as plt
 
 def tali(u, dx, jenis):
-    """a(u) = -u_xx dengan kondisi batas homogen (operator linier)."""
+    """a(u) = -u_xx dengan kondisi batas homogen (operator linear)."""
     um = np.roll(u, 1)
     up = np.roll(u, -1)
     if jenis == "dirichlet":      # titik dalam x_1..x_{N-1}

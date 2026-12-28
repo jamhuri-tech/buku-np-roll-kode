@@ -15,8 +15,8 @@ def f(t, u, dx, v):
     """Schrodinger i u_t = h u, jadi du/dt = -i h u (u kompleks)."""
     return -1j * hamilton(u, dx, v)
 
-def f_riil(t, y, dx, v):
-    """Bentuk riil: y = [a, b], u = a + i b, a' = h b, b' = -h a."""
+def f_real(t, y, dx, v):
+    """Bentuk real: y = [a, b], u = a + i b, a' = h b, b' = -h a."""
     a, b = y.reshape(2, -1)
     return np.concatenate([hamilton(b, dx, v), -hamilton(a, dx, v)])
 
@@ -48,9 +48,9 @@ for metode in ("RK23", "RK45", "DOP853", "Radau", "BDF", "LSODA"):
           f"{abs(norma(u, dx) - norma(u0, dx)):.1e}")
 
 y0 = np.concatenate([u0.real, u0.imag])
-print("bentuk riil [Re u, Im u], 2N =", y0.size)
+print("bentuk real [Re u, Im u], 2N =", y0.size)
 for metode in ("DOP853", "Radau", "LSODA"):
-    s = solve_ivp(f_riil, (0, t_akhir), y0, method=metode, args=(dx, v),
+    s = solve_ivp(f_real, (0, t_akhir), y0, method=metode, args=(dx, v),
                   rtol=1e-6, atol=1e-9)
     a, b = s.y[:, -1].reshape(2, -1)
     print(f"{metode:6s}  nfev {s.nfev:6d}   "

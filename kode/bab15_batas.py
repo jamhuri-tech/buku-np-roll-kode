@@ -67,7 +67,7 @@ def lap9_bc(u, x, y, bc):
     return (4 * sisi + sudut - 20 * u) / (6 * h**2)
 
 def matriks_9warna(op, nx, ny):
-    """Matriks sparse operator linier 9 titik dari 9 penerapan op."""
+    """Matriks sparse operator linear 9 titik dari 9 penerapan op."""
     i, k = np.indices((nx, ny))
     warna = (i + 3 * k) % 9
     baris, kolom, nilai = [], [], []

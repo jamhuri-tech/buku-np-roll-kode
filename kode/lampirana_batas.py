@@ -27,7 +27,7 @@ def uxx_bc(u, dx, grid, kiri, kanan):
     return (um - 2 * u + up) / dx**2
 
 def uxxxx_bc(u, dx, kiri, kanan):
-    """u_xxxx, grid titik; ujung "jepit", "sendi", atau "bebas"."""
+    """u_xxxx, grid titik; ujung "ux0", "uxx0", atau "bebas"."""
     um, umm = np.roll(u, 1), np.roll(u, 2)
     up, upp = np.roll(u, -1), np.roll(u, -2)
     if kiri == "bebas":                          # x_0 disimpan
@@ -35,13 +35,13 @@ def uxxxx_bc(u, dx, kiri, kanan):
         umm[0] = u[2] - 4 * u[1] + 4 * u[0]
     else:                                        # u_0 = 0 tak disimpan
         um[0] = umm[1] = 0.0
-        umm[0] = u[0] if kiri == "jepit" else -u[0]
+        umm[0] = u[0] if kiri == "ux0" else -u[0]
     if kanan == "bebas":                         # x_N disimpan
         up[-1] = upp[-2] = 2 * u[-1] - u[-2]
         upp[-1] = u[-3] - 4 * u[-2] + 4 * u[-1]
     else:
         up[-1] = upp[-2] = 0.0
-        upp[-1] = u[-1] if kanan == "jepit" else -u[-1]
+        upp[-1] = u[-1] if kanan == "ux0" else -u[-1]
     return (upp - 4 * up + 6 * u - 4 * um + umm) / dx**4
 
 def selesaikan(op, s):
@@ -60,9 +60,9 @@ def uji_uxx(N, grid, jenis):
                                     (jenis, kanan)), np.exp(x))
     return np.abs(u - np.exp(x)).max()
 
-balok = {("jepit", "bebas"): lambda x: x**2 * (6 - 4 * x + x**2) / 24,
-         ("jepit", "jepit"): lambda x: x**2 * (1 - x)**2 / 24,
-         ("sendi", "sendi"): lambda x: x * (1 - 2 * x**2 + x**3) / 24}
+balok = {("ux0", "bebas"): lambda x: x**2 * (6 - 4 * x + x**2) / 24,
+         ("ux0", "ux0"): lambda x: x**2 * (1 - x)**2 / 24,
+         ("uxx0", "uxx0"): lambda x: x * (1 - 2 * x**2 + x**3) / 24}
 
 def uji_balok(N, ujung):
     """Lendutan balok dengan beban merata satu: u_xxxx = 1."""

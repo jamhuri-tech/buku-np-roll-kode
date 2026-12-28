@@ -40,7 +40,7 @@ def eksak(x, t, x1=1.0, x2=3.0):
                     0.0)
 
 def posisi_kejut(x, u, aras):
-    """Titik terkanan dengan u >= aras (interpolasi linier)."""
+    """Titik terkanan dengan u >= aras (interpolasi linear)."""
     j = np.nonzero(u >= aras)[0][-1]
     return x[j] + (u[j] - aras) / (u[j] - u[j + 1]) * (x[1] - x[0])
 

@@ -92,7 +92,7 @@ def lapisan(N, rho, eps, n):
     w = dasar + 2 * np.pi * n * eps * np.cos(2 * np.pi * n * X)
     return X, Y, h, dasar - dasar.mean(), w - w.mean()
 
-def laju_linier(w0, h, nu, n):
+def laju_linear(w0, h, nu, n):
     """Laju tumbuh terbesar mode exp(2 pi i n x) di atas aliran w0(y)."""
     N = w0.size
     s1 = (4 / h**2 * (np.sin(np.pi * n * h)**2
@@ -121,13 +121,13 @@ def jalankan(rhs, w0, h, nu, t_eval, rtol=1e-5):
                     args=(w0.shape, h, nu, s))
     return sol.y.T.reshape(-1, *w0.shape), sol.nfev
 
-print("laju tumbuh linier lambda / rho, mode n = 2, nu = 0, N = 256")
+print("laju tumbuh linear lambda / rho, mode n = 2, nu = 0, N = 256")
 print("  alpha = 4 pi / rho   lambda / rho")
 kurva = []
 for alfa in (0.2, 0.3, 0.4, 0.4446, 0.5, 0.6, 0.7, 0.8, 0.9):
     rho = 4 * np.pi / alfa
     X, Y, h, dasar, w = lapisan(256, rho, 0.0, 2)
-    kurva.append((alfa, laju_linier(dasar[0], h, 0.0, 2) / rho))
+    kurva.append((alfa, laju_linear(dasar[0], h, 0.0, 2) / rho))
     if alfa in (0.2, 0.4446, 0.7):
         print(f"  {alfa:18.4f}   {kurva[-1][1]:.4f}")
 
@@ -138,7 +138,7 @@ ws, nfev = jalankan(f, w, h, 0.0, t, rtol=1e-9)
 amp = np.abs(np.fft.fft(ws, axis=1)[:, 2]).max(axis=1) / N
 pilih = (t >= 1.5) & (t <= 2.5)
 ukur = np.polyfit(t[pilih], np.log(amp[pilih]), 1)[0]
-teori = laju_linier(dasar[0], h, 0.0, 2)
+teori = laju_linear(dasar[0], h, 0.0, 2)
 print(f"simulasi N = {N}: laju {ukur:.4f}, nilai eigen {teori:.4f}")
 
 rho, nu, eps = 20.0, 5e-4, 0.05

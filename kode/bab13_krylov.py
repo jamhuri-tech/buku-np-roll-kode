@@ -15,7 +15,7 @@ def operator(u, dx, km, kp, g0, gL):
     return (q_kanan - q_kiri) / dx
 
 def buat_operator(dx, km, kp):
-    """LinearOperator A u = a(u) dengan data batas nol (linier)."""
+    """LinearOperator A u = a(u) dengan data batas nol (linear)."""
     n = km.size
     return LinearOperator((n, n), dtype=float,
                           matvec=lambda v: operator(v, dx, km, kp, 0, 0))

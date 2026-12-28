@@ -24,7 +24,7 @@ def f(t, rho, dx, rho_masuk, k_lampu, merah):
     return -(qh - qm) / dx
 
 def ujung_antrean(x, rho, aras=0.7):
-    """Sel pertama dari kiri dengan rho >= aras (interpolasi linier)."""
+    """Sel pertama dari kiri dengan rho >= aras (interpolasi linear)."""
     j = np.nonzero(rho >= aras)[0][0]
     return x[j - 1] + (aras - rho[j - 1]) / (rho[j] - rho[j - 1]) * (
         x[j] - x[j - 1])

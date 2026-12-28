@@ -25,7 +25,7 @@ def pola_roll(shape, geseran, periodik=True):
     return J
 
 def matriks_9warna(op, nx, ny):
-    """Matriks sparse operator linier 9 titik dari 9 penerapan op."""
+    """Matriks sparse operator linear 9 titik dari 9 penerapan op."""
     i, k = np.indices((nx, ny))
     warna = (i + 3 * k) % 9
     baris, kolom, nilai = [], [], []

@@ -8,7 +8,7 @@ Radau   ditolak: `y0` is complex, but the chosen solver does
 BDF        0     258     1   3.1e-06   1.9e-06
 LSODA   ditolak: `y0` is complex, but the chosen solver does
         not support integration in a complex domain.
-bentuk riil [Re u, Im u], 2N = 300
+bentuk real [Re u, Im u], 2N = 300
 DOP853  nfev    254   galat 2.5e-07
 Radau   nfev    833   galat 2.6e-09
 LSODA   nfev    388   galat 7.3e-08
