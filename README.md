@@ -1,8 +1,9 @@
-# Kode buku *Menyelesaikan Persamaan Diferensial Parsial dengan `np.roll`*
+# Kode buku *Solusi Numerik Persamaan Diferensial Parsial dengan Metode Garis*
 
-Repositori ini memuat semua program yang tercetak di buku **Menyelesaikan
-Persamaan Diferensial Parsial dengan `np.roll`: Method of Lines dan `solve_ivp`
-dalam Python** karya Mohammad Jamhuri (edisi pertama, Desember 2026).
+Repositori ini memuat semua program yang tercetak di buku **Solusi Numerik
+Persamaan Diferensial Parsial dengan Metode Garis: Komputasi dengan Python dan
+SciPy** karya Mohammad Jamhuri (edisi pertama, Desember 2026). Turunan ruang
+dihitung dengan `np.roll`, dan waktu diintegrasikan dengan `solve_ivp`.
 
 Setiap program berdiri sendiri: satu file memuat semua `import` dan fungsi yang
 diperlukannya.
