@@ -1,0 +1,12 @@
+operator     maks |real|   maks |imajiner|
+ux_upwind       2.000         1.000
+ux              0.000         1.000
+ux_upwind2      4.000         2.202
+ux_upwind3      1.333         1.372
+ux4             0.000         1.372
+uxx             4.000         0.000
+uxx4            5.333         0.000
+uxxx            0.000         2.598
+uxxxx          16.000         0.000
+lap2            8.000
+lap9            5.333

@@ -1,0 +1,8 @@
+ambang Turing b_c = 3.7974, Hopf 1 + a^2 = 10.0
+mode tercepat n = 11, panjang gelombang 5.818, laju 0.4120
+nfev 1359, njev 9
+t =  10: mode dominan n = 12, maks |u - a| = 0.1340
+t = 400: mode dominan n = 11, maks |u - a| = 1.8991
+neraca rata-rata: maks selisih 9.2e-06
+<u> akhir = 3.00000000 (harus a = 3.0)
+maks |du/dt| akhir = 1.1e-04

@@ -1,0 +1,13 @@
+galat maks psi dan banyak iterasi cg (rtol = 1e-10)
+   N   galat cg   orde  |cg-fft|  iter mulus  iter acak
+  32   3.83e-02         1.5e-11          52         72
+  64   9.53e-03   2.01  7.3e-12         104        144
+ 128   2.38e-03   2.00  5.6e-12         207        288
+ 256   5.94e-04   2.00  3.8e-12         415        573
+residu |w + lap2(psi)| maks, N = 64
+  simbol 5 titik  residu 6.0e-13  galat psi 9.5e-03
+  kx^2 + ky^2     residu 4.7e-02  galat psi 2.7e-15
+cg tanpa proyeksi, rata-rata w = 0.5: info = 500, residu 7.6e+17
+divergensi diskret maks: 2.7e-15
+|rot - w| maks: 1.42e-01
+papan catur: |div2(grad2)| = 0e+00, |lap2| h^2 = 8.0

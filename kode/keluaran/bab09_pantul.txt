@@ -1,0 +1,3 @@
+ujung   tanda   galat maks t = 1   e_h(1.6) / e_h(0) - 1
+tetap    -1      2.88e-03        -1.4e-14
+bebas    +1      2.88e-03        -3.3e-14

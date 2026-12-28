@@ -1,0 +1,8 @@
+x.shape = (81,)  y.shape = (41,)
+X.shape = (81, 41)  u.shape = (81, 41)
+u[60, 12] = 1.45 = u(1.5, 0.3) = 1.45
+meshgrid bawaan: X.shape = (41, 81)
+axis=0 vs u_x: 1.79e-02
+axis=0 vs u_y: 4.56e+00
+axis=1 vs u_y: 1.79e-02
+pcolormesh(x, y, u): TypeError, bentuk tidak cocok

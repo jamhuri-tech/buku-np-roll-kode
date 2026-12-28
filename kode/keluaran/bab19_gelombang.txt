@@ -1,0 +1,20 @@
+gelombang datar 20 derajat; g = 2 pi / (kap h)
+  n    N   g     galat     galat (kap disesuaikan)  ramalan fase
+  2   20  10.0  2.11e-01  7.53e-02               2.10e-01
+  4   40  10.0  4.55e-01  7.92e-02               4.20e-01
+  8   80  10.0  1.00e+00  9.63e-02               8.41e-01
+ 16  160  10.0  2.00e+00  1.34e-01               1.68e+00
+kap^3 h^2 tetap:
+  2   20  10.0  2.11e-01  7.53e-02               2.10e-01
+  4   57  14.2  2.17e-01  3.87e-02               2.07e-01
+  6  104  17.3  2.29e-01  2.86e-02               2.10e-01
+  8  160  20.0  2.40e-01  2.39e-02               2.10e-01
+celah ganda: galat relatif L2 di |x| < 6, 1 < y < 10
+  h = 1/ 8  Robin              0.8582
+  h = 1/ 8  Robin, sesuai      0.2000
+  h = 1/ 8  Robin + lapisan    0.8701
+  h = 1/ 8  sesuai + lapisan   0.1794
+  h = 1/16  Robin              0.2279
+  h = 1/16  Robin, sesuai      0.0533
+  h = 1/16  Robin + lapisan    0.2202
+  h = 1/16  sesuai + lapisan   0.0430

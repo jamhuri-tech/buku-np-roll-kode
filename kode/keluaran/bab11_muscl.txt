@@ -1,0 +1,22 @@
+profil mulus u0 = sin x, t = 0.5: galat L1 dan orde
+  skema            N=100     N=200     N=400    orde
+  orde satu      5.84e-02 3.10e-02 1.60e-02   0.95
+  tanpa limiter  4.55e-04 1.16e-04 2.90e-05   1.99
+  minmod         4.79e-03 1.28e-03 3.42e-04   1.91
+  van Leer       2.00e-03 4.76e-04 1.14e-04   2.06
+pulsa Burgers, t = 2: galat L1, lebar kejut, nilai ekstrem
+  skema           N   L1       sel kejut  max u   min u    nfev
+  orde satu      100  2.72e-01     4      0.972   0.000    674
+  orde satu      400  8.84e-02     4      1.000   0.000   2156
+  tanpa limiter  100  1.05e-01     2      1.096  -0.022   1244
+  tanpa limiter  400  2.74e-02     2      1.101  -0.018   4658
+  minmod         100  1.27e-01     2      0.999   0.000   1364
+  minmod         400  3.20e-02     2      1.000   0.000   4772
+  van Leer       100  9.66e-02     2      1.000   0.000   1094
+  van Leer       400  2.39e-02     2      1.000   0.000   3836
+adveksi u_t + u_x = 0, tangga, satu putaran (t = 10), N = 100
+  skema           L1       sel loncatan  max u   min u    nfev
+  orde satu      1.59e+00    69         0.955   0.003   1352
+  tanpa limiter  5.28e-01    16         1.117  -0.117   3206
+  minmod         6.31e-01    28         1.000   0.000   3938
+  van Leer       4.32e-01    18         1.000   0.000   4052

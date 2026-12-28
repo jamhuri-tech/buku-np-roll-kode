@@ -1,0 +1,11 @@
+sebelum t_b = 1: galat maks terhadap karakteristik, N = 200
+  t = 0.5: galat 5.53e-04 / 4.01e-04   max|u_x| =   1.99  (teori   2.00)
+  t = 0.8: galat 5.84e-03 / 4.23e-03   max|u_x| =   4.76  (teori   5.00)
+  t = 0.9: galat 2.49e-02 / 1.85e-02   max|u_x| =   8.04  (teori  10.00)
+waktu pecah numerik: TV(u) pertama kali > 4 (1 + 1e-3)
+  konservatif: t_b = 1.065, TV(t = 2) =  68.24
+  simetri    : t_b = 1.040, TV(t = 2) =  93.52
+massa dan energi (dx sum u, dx sum u^2 / 2) di t = 2
+  eksak      : massa   6.7e-16, energi 1.025320 (awal 1.570796)
+  konservatif: massa   2.2e-16, energi 1.226932, nfev 566
+  simetri    : massa  -2.2e-16, energi 1.570796, nfev 677

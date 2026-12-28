@@ -1,0 +1,21 @@
+laju tumbuh linier lambda / rho, mode n = 2, nu = 0, N = 256
+  alpha = 4 pi / rho   lambda / rho
+              0.2000   0.1379
+              0.4446   0.1896
+              0.7000   0.1478
+simulasi N = 128: laju 5.2693, nilai eigen 5.2756
+penggulungan, rho = 20, nu = 0.0005, t = 1
+  skema      N   |w_N - w_2N| L1   maks |w|   enstrofi  nfev
+  arakawa   32          7.976e-01      17.58      21.12   188
+  arakawa   64          2.394e-01      17.37      20.91   182
+  arakawa  128          5.992e-02      17.28      20.85   320
+  arakawa  256                         17.26      20.84   668
+  van Leer  32          5.135e-01      16.31      18.81   602
+  van Leer  64          1.337e-01      17.04      20.30   812
+  van Leer 128          3.193e-02      17.22      20.75  1256
+  van Leer 256                         17.25      20.82  2252
+van Leer - arakawa, N = 256: L1 2.865e-02
+lapisan tipis, rho = 100, nu = 0.0001, t = 1
+  arakawa  N =  64: w awal [ -100.3,  100.3], t = 1 [  -89.8,   89.8]
+  van Leer N =  64: w awal [ -100.3,  100.3], t = 1 [  -46.9,   46.9]
+  arakawa  N = 256: w awal [ -100.3,  100.3], t = 1 [  -66.8,   66.8]

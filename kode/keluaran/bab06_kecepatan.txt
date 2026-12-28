@@ -1,0 +1,5 @@
+a(x), adveksi    : galat 1.80e-03, max u akhir 0.9944
+a(x), konservatif: galat 4.27e-03, max u akhir 2.0187
+massa konservatif: 1.253314137316 -> 1.253314137315
+massa adveksi    : 1.253314 -> 0.653347
+a(t)             : galat 2.69e-04, nfev 1448

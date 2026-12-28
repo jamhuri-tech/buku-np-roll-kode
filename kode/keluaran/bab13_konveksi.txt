@@ -1,0 +1,17 @@
+Pe_L = c / D = 100, maks u eksak 0.9439
+   N  Pe_sel  skema     info  iterasi  maks u   galat
+  20   5.00   sentral     0      19   1.3786   4.35e-01
+  20   5.00   upwind      0      19   0.8722   1.60e-01
+  40   2.50   sentral     0      39   1.0861   1.93e-01
+  40   2.50   upwind      0      39   0.9017   2.04e-01
+  80   1.25   sentral     0      79   0.9502   5.57e-02
+  80   1.25   upwind      0      79   0.9202   1.58e-01
+ 160   0.62   sentral     0     159   0.9454   1.21e-02
+ 160   0.62   upwind      0     159   0.9311   9.22e-02
+ 320   0.31   sentral     0     319   0.9443   3.02e-03
+ 320   0.31   upwind      0     319   0.9371   5.07e-02
+ 640   0.16   sentral     0     639   0.9440   7.49e-04
+ 640   0.16   upwind      0     639   0.9405   2.70e-02
+orde sentral: 1.17 1.79 2.20 2.01 2.01
+orde upwind: -0.35 0.37 0.78 0.86 0.91
+cg pada operator tak simetris (N = 160): info 636, galat 8.6e+01

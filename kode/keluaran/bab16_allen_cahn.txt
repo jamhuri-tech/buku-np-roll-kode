@@ -1,0 +1,17 @@
+ramalan: r^2 = r0^2 - 2 eps^2 t, lenyap pada t = 112.5
+RK45: nfev 11498, njev 0, nlu 0
+BDF: nfev 555, njev 11, nlu 46
+d(r^2)/dt: terukur -7.9838e-04, ramalan -8.0000e-04, rasio 0.9980
+  t =   0.0: r = 0.30109, ramalan 0.30000
+  t =  20.0: r = 0.27336, ramalan 0.27203
+  t =  50.0: r = 0.22542, ramalan 0.22361
+  t = 100.0: r = 0.10347, ramalan 0.10000
+pemisahan fase: nfev 1604, njev 2, nlu 100
+energi turun monoton: True
+maks |e_h(t) - e_h(1) + integral h^2 sum f^2| = 4.72e-07
+  t =    0: e_h = 0.37352, rata-rata u = -0.0004
+  t =    1: e_h = 0.24990, rata-rata u = -0.0012
+  t =    3: e_h = 0.24731, rata-rata u = -0.0086
+  t =    6: e_h = 0.13395, rata-rata u = -0.1023
+  t =   15: e_h = 0.05909, rata-rata u = -0.2570
+  t =   40: e_h = 0.04385, rata-rata u = -0.3867

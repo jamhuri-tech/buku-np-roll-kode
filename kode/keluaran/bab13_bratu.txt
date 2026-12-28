@@ -1,0 +1,25 @@
+titik balik eksak: theta_c = 4.798715, lam_c = 3.513831
+lam = 1: theta bawah 1.517165, atas 10.938703
+   N  cabang  M    nit  nfev   u(1/2)    galat
+  50  bawah  -     4    85   0.14054   5.69e-06
+  50  bawah  ya    4    16   0.14054   5.69e-06
+  50  atas   -     5   116   4.09133   1.09e-03
+  50  atas   ya    5    30   4.09133   1.09e-03
+ 100  bawah  -     6   136   0.14054   1.42e-06
+ 100  bawah  ya    4    16   0.14054   1.42e-06
+ 100  atas   -     8   226   4.09143   2.72e-04
+ 100  atas   ya    5    29   4.09143   2.72e-04
+ 200  bawah  -     9   252   0.14054   3.56e-07
+ 200  bawah  ya    4    16   0.14054   3.56e-07
+ 200  atas   -    13   393   4.09146   6.80e-05
+ 200  atas   ya    5    29   4.09146   6.80e-05
+ 400  bawah  -    17   584   0.14054   8.89e-08
+ 400  bawah  ya    4    15   0.14054   8.89e-08
+ 400  atas   -    26   953   4.09147   1.70e-05
+ 400  atas   ya    5    28   4.09147   1.70e-05
+kontinuasi lambda: gagal di lam = 3.75 (terakhir berhasil 3.50)
+titik balik diskret dari kontinuasi amplitudo:
+  N =  25: lam_c 3.510902, mu_c 1.1842, galat 2.93e-03  
+  N =  50: lam_c 3.513098, mu_c 1.1869, galat 7.33e-04  orde 2.00
+  N = 100: lam_c 3.513646, mu_c 1.1870, galat 1.84e-04  orde 1.99
+  N = 200: lam_c 3.513784, mu_c 1.1870, galat 4.72e-05  orde 1.97

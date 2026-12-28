@@ -1,0 +1,14 @@
+matriks vs np.roll: 3e-14, simetri: 0e+00
+satu letak grid (geser 0): galat maksimum -lap u = 1
+   N    tangga   orde    potong   orde
+  20   2.74e-02    -    1.58e-03    - 
+  40   1.33e-02  1.04   5.26e-04  1.59
+  80   8.20e-03  0.70   1.45e-04  1.85
+ 160   4.47e-03  0.88   3.86e-05  1.91
+ 320   2.14e-03  1.06   9.83e-06  1.97
+dua belas letak grid acak: orde dari kemiringan rata-rata
+  selaput     tangga 0.94   potong 1.87
+  manufaktur  tangga 0.94   potong 1.88
+  lambda_1    tangga 1.01   potong 2.01
+jari-jari semu 1 + c h dari lambda_1 tangga:
+  c = 0.373 0.360 0.363 0.380 0.369 0.338 0.373

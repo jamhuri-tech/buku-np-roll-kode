@@ -1,0 +1,11 @@
+transport spektral sampai t = 1.7: galat rata-rata dan orde
+                 32      64     128     256     512   orde
+  tangga    6.6e-02 3.7e-02 2.3e-02 1.1e-02 8.2e-03   0.75
+  tenda     4.3e-03 1.3e-03 4.3e-04 9.0e-05 3.6e-05   1.73
+  lonceng   2.3e-04 1.8e-05 1.6e-06 8.5e-08 8.7e-09   3.67
+  halus     1.1e-16 1.3e-16 1.3e-16 1.3e-16 1.4e-16      -
+tangga, N = 128: galat maksimum satu putaran penuh 6e-15
+pada t = 1.7: FFT -0.136 sampai 1.143, van Leer -0.000 sampai 1.000
+lonjakan FFT terbesar di atas 1:
+  N =  128   0.145
+  N = 1024   0.140

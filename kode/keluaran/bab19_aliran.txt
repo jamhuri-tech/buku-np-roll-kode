@@ -1,0 +1,17 @@
+   N   galat phi   orde   galat a    orde    cacat
+  16   9.88e-04          1.73e-02           0.0e+00
+  32   2.50e-04   1.98   4.58e-03   1.92   -1.1e-16
+  64   6.26e-05   2.00   1.17e-03   1.96    0.0e+00
+ 128   1.57e-05   2.00   2.97e-04   1.98   -1.1e-16
+simetri A  : |p.Bq - q.Bp| / |p.Bq| = 3e-02
+simetri W A: |p.Bq - q.Bp| / |p.Bq| = 8e-16
+dua pintu, tepi bernilai penuh, N = 40:
+  A, b diproyeksi      info    0  iterasi  854  residu 1e-11
+  W A, W b             info 2000  iterasi 2000  residu 4e+15
+  W A, W b diproyeksi  info    0  iterasi  362  residu 9e-12
+tepi pintu bernilai setengah:
+   N   debit x=0.5  x=1.0    x=1.5   cacat   |a - psi_y|
+  20   0.300000  0.300000  0.300000   7.1e-17   2e-11
+  40   0.300000  0.300000  0.300000   7.1e-17   7e-11
+  80   0.300000  0.300000  0.300000   7.1e-17   2e-10
+ 160   0.300000  0.300000  0.300000   3.6e-17   3e-10

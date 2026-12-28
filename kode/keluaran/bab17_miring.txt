@@ -1,0 +1,14 @@
+satu periode, (a, b) = (1, 0.5), t = 2: galat maksimum
+  skema       N=32      N=64      N=128     N=256    orde
+  upwind 1  8.744e-01 7.778e-01 6.383e-01 4.712e-01  0.44
+  upwind 3  2.456e-01 5.676e-02 8.421e-03 1.085e-03  2.96
+  sentral 4 9.566e-02 8.755e-03 5.601e-04 3.517e-05  3.99
+difusi numerik upwind 1, kecepatan 1, N = 128, t = 0.25
+  sudut  searah: ukur    rumus    silang: ukur    rumus
+    0.0   3.9063e-03  3.9062e-03   2.1684e-19  0.0000e+00
+   22.5   3.2993e-03  3.2993e-03   1.8045e-03  1.8045e-03
+   45.0   2.7621e-03  2.7621e-03   2.7621e-03  2.7621e-03
+Euler maju, upwind 1, derau awal, 400 langkah: max |u|
+  (a, b) = (1, 0): nu = 0.98 -> 4.65e-01,  nu = 1.05 -> 1.84e+16
+  (a, b) = (1, 0.5): nu = 0.98 -> 8.25e-02,  nu = 1.05 -> 3.09e+15
+  (a, b) = (1, 1): nu = 0.98 -> 8.05e-02,  nu = 1.05 -> 2.98e+15

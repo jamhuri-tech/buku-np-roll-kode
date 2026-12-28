@@ -1,0 +1,3 @@
+y0.shape : (1024,)  sol.y.shape: (1024, 2)
+galat thd PDB eksak : 3.08e-10
+galat thd PDP eksak : 3.22e-03

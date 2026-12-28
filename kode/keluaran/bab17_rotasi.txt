@@ -1,0 +1,10 @@
+tiga benda, satu putaran (t = 1), N = 100
+  skema          galat L1   min u    max u    dmassa    nfev
+  upwind 1       1.041e-01   0.0008   0.5404  -1.1e-17   2420
+  tanpa limiter  3.488e-02  -0.1140   1.1493   0.0e+00   2372
+  van Leer       3.536e-02  -0.0000   0.9443  -1.1e-17   2240
+Gauss mulus, satu putaran: galat L1
+  skema          N=50      N=100     N=200     orde
+  upwind 1      2.538e-02 1.854e-02 1.230e-02  0.45  0.59
+  tanpa limiter 5.629e-03 1.486e-03 3.666e-04  1.92  2.02
+  van Leer      5.299e-03 1.557e-03 4.030e-04  1.77  1.95

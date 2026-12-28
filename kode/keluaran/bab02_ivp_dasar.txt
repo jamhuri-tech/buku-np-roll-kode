@@ -1,0 +1,12 @@
+sol.t       : [0.  0.5 1. ]
+sol.y.shape : (50, 3)
+status      : 0  success: True
+nfev, njev, nlu : 74 1 10
+rtol        RK45   DOP853    Radau      BDF  (galat)
+1e-03    1.0e-11  2.0e-12  7.7e-07  6.5e-05
+1e-06    2.3e-12  8.4e-13  4.1e-10  4.9e-07
+1e-09    3.0e-12  2.3e-13  7.5e-14  1.9e-09
+rtol        RK45   DOP853    Radau      BDF  (nfev)
+1e-03        998      998      138       52
+1e-06       1052      974      276       83
+1e-09       1046     1382      796      217

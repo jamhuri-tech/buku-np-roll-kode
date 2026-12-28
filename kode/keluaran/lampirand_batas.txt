@@ -1,0 +1,6 @@
+hantu, tepi D: 8.31e-04 2.10e-04  orde 1.98
+hantu, tepi N: 3.80e-04 9.60e-05  orde 1.99
+hantu, tepi R: 6.81e-04 1.72e-04  orde 1.98
+lap5_bc: 2.88e-03 7.20e-04  orde 2.00
+lap9_bc: 3.19e-03 7.95e-04  orde 2.00
+matriks_1d sama dengan operatornya: True

@@ -1,0 +1,10 @@
+bendungan lingkaran, t = 2: banding acuan radial, simetri
+   N   L1(h)      orde  dmassa    |h - h^T|  |h - balik x|  nfev
+   50  2.592e+01    -   -1.0e-05   0.0e+00    0.0e+00        338
+  100  1.485e+01  0.80  -2.8e-11   0.0e+00    0.0e+00        578
+  200  7.117e+00  1.06   0.0e+00   0.0e+00    0.0e+00        992
+kolam tertutup 10 m x 10 m, N = 100: massa dan energi
+  t = 0: dmassa  0.0e+00, energi 566.0311, max h 1.9975
+  t = 1: dmassa  2.5e-16, energi 565.5272, max h 1.3820
+  t = 2: dmassa -1.7e-15, energi 564.2389, max h 1.5636
+  t = 4: dmassa -2.0e-15, energi 561.8914, max h 1.3919

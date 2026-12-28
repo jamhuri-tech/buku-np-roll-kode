@@ -1,0 +1,15 @@
+periksa sudut (N = 4, kiri bawah):
+  xm ym[0, 0] = 1.0  u(0, 0) = 1.0
+  xp yp[-1, -1] = 2.718282  u(1, 1) = 2.718282
+periksa matriks (N = 8): nnz = 361, |A v - op(v)| = 5.7e-14
+kasus               N=8       N=16      N=32      N=64
+5 titik             4.61e-05  1.20e-05  3.07e-06  7.69e-07
+                    orde        1.94      1.97      2.00
+9 titik             8.92e-04  2.23e-04  5.59e-05  1.40e-05
+                    orde        2.00      2.00      2.00
+9 titik + koreksi   3.66e-06  2.37e-07  1.48e-08  9.26e-10
+                    orde        3.95      4.00      4.00
+sudut salah         1.56e-01  1.56e-01  1.56e-01  1.56e-01
+                    orde        0.01      0.00      0.00
+kiri Neumann        2.52e-04  6.72e-05  1.71e-05  4.29e-06
+                    orde        1.91      1.97      1.99

@@ -1,0 +1,14 @@
+paket bebas, DOP853 rtol 1e-10: galat maks di t = 4
+  N =  300: galat 1.26e-01  nfev   1106  
+  N =  600: galat 3.13e-02  nfev   1718  orde 2.00
+  N = 1200: galat 7.80e-03  nfev   7358  orde 2.01
+  N = 2400: galat 1.95e-03  nfev  25946  orde 2.00
+  dtype y0: complex128   dtype sol.y: complex128
+N = 600: norma awal 1.000000000000
+  energi awal 2.238053 (kontinu 2.250000)
+rtol      nfev   |dnorma|   |denergi|  galat(t = 4)
+1e-04    1622   3.2e-09    2.9e-08    3.13e-02
+1e-06    1634   9.6e-12    9.0e-11    3.13e-02
+1e-08    1802   3.7e-11    3.5e-10    3.13e-02
+1e-10    1718   2.8e-13    2.6e-12    3.13e-02
+lebar di t = 4: 2.855184, kontinu 2.915476, diskret 2.860812

@@ -1,0 +1,18 @@
+laju tumbuh mode kecil 1e-6 cos(k x), t = 0..5:
+   n        k     terukur    diskret   kontinu k^2 - k^4
+   4   0.2500   +0.05855   +0.05855   +0.05859
+  11   0.6875   +0.24915   +0.24909   +0.24925
+  16   1.0000   +0.01266   +0.01262   +0.00000
+  20   1.2500   -0.81414   -0.81374   -0.87891
+lambda terbesar sistem PDB = 647 (mode k dx = pi)
+pemilihan solver, t = 0..30:
+  metode          N = 128: nfev  njev  langkah   N = 256: nfev  njev  langkah
+  RK45                2186     0      313           40982     0     5852
+  DOP853              2030     0      164           36446     0     3031
+  LSODA               1791    12      194            6187    23      221
+  Radau                824    16      102            1228    35      113
+  BDF                  436     1      148             420     1      142
+rata-rata u, maks |mean|  : 4.7e-11
+laju pisah dua lintasan   : 0.063
+jarak N=256 vs 512 > 0.1 sejak t = 35.2
+BDF t = 0..150: nfev 8327, njev 131

@@ -1,0 +1,16 @@
+u_x = cos(th) u_r - sin(th) u_th / r: galat maksimum
+   N   seberang   orde   cermin     salah putar
+  16   9.99e-02     -    4.94e-01   1.33e+01
+  32   2.66e-02   1.91   4.98e-01   2.71e+01
+  64   6.90e-03   1.95   5.00e-01   5.50e+01
+ 128   1.74e-03   1.99   5.00e-01   1.10e+02
+lap u = s dengan stencil orde 4: galat maksimum u
+   N   seberang   orde   cermin     orde
+   8   6.76e-03     -    9.71e-03     - 
+  16   4.47e-04   3.92   4.90e-03   0.99
+  32   2.81e-05   3.99   2.46e-03   1.00
+  64   1.77e-06   3.99   1.23e-03   1.00
+pulsa menyeberangi pusat, t = 0.8: galat maksimum (nfev)
+   N   seberang         cermin           konservatif
+  32   8.62e-02 (1982)  7.91e-01 (1862)  9.24e-02 (1952)
+  64   3.01e-02 (9542)  7.80e-01 (8882)  3.79e-02 (9518)

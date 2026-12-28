@@ -1,0 +1,14 @@
+maks |J_analitik - J_beda_hingga| = 1.5e-07
+pola_turing mencakup Jacobian: True (nnz pola 432, nnz J 432)
+laju tumbuh m=3: terukur 0.055470, diskret 0.055468, kontinu 0.053988
+cara       langkah   nfev  panggil  njev nlu   beda   waktu/pola
+RK45         5014  34964   34964    0   0  4e-06  1.5 sampai 4
+BDF padat     266    676    6823    3  63  7e-14  lebih dari 10
+BDF pola      266    676     718    3  63  5e-14  kurang dari 1.5
+BDF jac       266    676     676    3  63  0e+00  kurang dari 1.5
+n = 64: 8192 unknown, langkah 297, nfev 742, njev 7, nlu 78
+t =   0.0: u in [0.9610, 1.0326], maks |du/dt| = 6.4e-01
+t =  80.0: u in [0.8694, 1.1430], maks |du/dt| = 7.3e-03
+t = 120.0: u in [0.5877, 1.5766], maks |du/dt| = 1.0e-02
+t = 400.0: u in [0.5751, 1.4491], maks |du/dt| = 4.7e-04
+lambda_maks difusi v = 328; RK45 perlu dt < 1.0e-02

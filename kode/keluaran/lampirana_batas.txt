@@ -1,0 +1,10 @@
+operator, batas     N = 20     N = 40     orde
+uxx titik D        4.41e-05   1.10e-05   2.00
+uxx titik N        9.24e-04   2.31e-04   2.00
+uxx titik R        3.08e-04   7.70e-05   2.00
+uxx sel D          8.31e-04   2.10e-04   1.98
+uxx sel N          3.80e-04   9.60e-05   1.99
+uxx sel R          6.81e-04   1.72e-04   1.98
+uxxxx jepit-bebas  3.13e-04   7.81e-05   2.00
+uxxxx jepit-jepit  5.21e-05   1.30e-05   2.00
+uxxxx sendi-sendi  2.60e-05   6.51e-06   2.00

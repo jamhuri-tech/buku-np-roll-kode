@@ -1,0 +1,8 @@
+silinder diameter 1; rata-rata dan amplitudo pada paruh kedua
+ Re   sel   kotak    eta   nfev    c_seret  c_angkat  Strouhal
+ 40    10  16 x  8  0.02  11792    1.958    0.0013     -
+100    10  16 x  8  0.04   5204    1.846    0.4764   0.1813
+100    10  16 x  8  0.02  11468    1.798    0.5226   0.1798
+100    16  16 x  8  0.02  12254    1.718    0.5197   0.1824
+100    10  24 x 16  0.02  11552    1.621    0.4065   0.1670
+Strouhal terukur Re = 100: 0.1643

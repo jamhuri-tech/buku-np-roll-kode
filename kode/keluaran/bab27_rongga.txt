@@ -1,0 +1,16 @@
+divergensi maksimum pada t = 1, N = 32
+  tanpa tekanan    3.7e+01
+  dengan proyeksi  2.3e-13
+manufaktur, nu = 1/20, t = 1
+   N   galat u  orde   galat p  orde   div
+  16   4.49e-02   nan  7.99e-02   nan   1e-13
+  32   1.15e-02  1.97  1.82e-02  2.13   5e-13
+  64   2.87e-03  1.99  4.41e-03  2.05   2e-12
+rongga Re = 100 pada garis tengah
+   N     min u     min v     maks v   selisih akhir
+  16  -0.19567  -0.24243   0.16412   1e-06
+  32  -0.20901  -0.25052   0.17540   2e-06
+  64  -0.21281  -0.25299   0.17858   1e-06
+extr  -0.21408  -0.25381   0.17964
+Ghia  -0.21090  -0.24533   0.17527
+beda terbesar dari 15 angka Ghia: 0.0038 di y = 0.8516

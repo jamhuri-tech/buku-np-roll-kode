@@ -1,0 +1,9 @@
+omega = 6.332920 + 1.565742 i, sisa 4e-15
+galat maks p pada t = 2
+   h        satu lapis   orde   ekstrapolasi   orde
+ 0.100    3.073e-02           3.916e-02          
+ 0.050    1.110e-02    1.47   1.098e-02      1.83
+ 0.025    4.490e-03    1.31   2.861e-03      1.94
+kasus    serapan   Sabine    Eyring    T awal    T akhir   neraca   nfev
+merata    27.94   0.346 s   0.292 s   0.277 s   0.371 s   4e-06   11480
+lantai    17.02   0.568 s   0.515 s   0.533 s   2.854 s   5e-06   14816

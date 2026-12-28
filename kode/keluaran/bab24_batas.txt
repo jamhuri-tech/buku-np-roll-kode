@@ -1,0 +1,14 @@
+batas      matriks vs lap3   simetri
+DDDDDD     2e-15            0e+00
+NNNNNN     2e-15            0e+00
+PPDNRD     1e-15            0e+00
+periodik   1e-15            0e+00
+jumlah lap3 = -0.534375650935, flux masuk = -0.534375650935
+Poisson di kotak 1 x 1.5 x 0.5, galat maks (iterasi cg)
+  N    titik   DDDDDD           DNDNDN           DNRDNR           sisi z- salah
+   8      384   1.16e-02 ( 40)  8.86e-03 ( 57)  7.37e-03 ( 62)  1.65e+00 ( 40) 
+  16     3072   3.57e-03 ( 80)  2.53e-03 (114)  2.32e-03 (126)  2.41e+00 ( 80) 
+  32    24576   1.10e-03 (158)  6.69e-04 (216)  6.60e-04 (251)  3.05e+00 (158) 
+  64   196608   3.15e-04 (310)  1.72e-04 (427)  1.77e-04 (495)  3.52e+00 (310) 
+orde maks (32 ke 64): [ 1.8   1.96  1.9  -0.21]
+orde rms  (32 ke 64): [ 1.99  2.    2.   -0.01]

@@ -1,0 +1,9 @@
+   N  konservatif  orde  bentuk biasa  orde
+  16   3.119e-03      -   3.316e-03       -
+  32   7.892e-04   1.98   8.264e-04    2.00
+  64   1.969e-04   2.00   2.064e-04    2.00
+ 128   4.922e-05   2.00   5.160e-05    2.00
+ 256   1.231e-05   2.00   1.290e-05    2.00
+massa awal 2.061670178918
+konservatif  t = 1: perubahan massa -3.0e-12
+bentuk biasa t = 1: perubahan massa 4.7e-04

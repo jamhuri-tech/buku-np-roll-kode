@@ -1,0 +1,25 @@
+S @ u == np.roll(u, -1): True
+S =
+[[0 1 0 0 0 0]
+ [0 0 1 0 0 0]
+ [0 0 0 1 0 0]
+ [0 0 0 0 1 0]
+ [0 0 0 0 0 1]
+ [1 0 0 0 0 0]]
+pola_roll == diags wrap: True
+[[1 1 0 0 0 1]
+ [1 1 1 0 0 0]
+ [0 1 1 1 0 0]
+ [0 0 1 1 1 0]
+ [0 0 0 1 1 1]
+ [1 0 0 0 1 1]]
+tanpa wrap (periodik=False):
+[[1 1 0 0 0 0]
+ [1 1 1 0 0 0]
+ [0 1 1 1 0 0]
+ [0 0 1 1 1 0]
+ [0 0 0 1 1 1]
+ [0 0 0 0 1 1]]
+2D 4x5: nnz Jacobian = 82, nnz pola = 82, nnz pola periodik = 100
+pola mencakup Jacobian: True
+maks |J_analitik - J_beda_hingga| = 3.7e-07, D/h^2 = 16

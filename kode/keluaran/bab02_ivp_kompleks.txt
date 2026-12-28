@@ -1,0 +1,5 @@
+N =  500: nfev =  6206, galat = 8.08e-03, |mu(3) - mu(0)| = 3.5e-10
+N = 1000: nfev = 31982, galat = 2.02e-03, |mu(3) - mu(0)| = 2.6e-12
+dtype u0: complex128  dtype sol.y: complex128
+LSODA: `y0` is complex, but the chosen solver does not support
+integration in a complex domain.

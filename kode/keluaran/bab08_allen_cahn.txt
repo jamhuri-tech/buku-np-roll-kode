@@ -1,0 +1,12 @@
+pasangan kink, t = 20: maks |u - u0| = 6.91e-04
+nfev 2777, njev 39
+energi turun monoton: True, kenaikan terbesar -5.8e-15
+     t    antarmuka   energi
+     0.0    136     0.36151
+     1.0     10     0.24988
+     5.0      4     0.18710
+    20.6      4     0.09423
+   100.0      4     0.09423
+   486.0      4     0.09423
+  2000.0      2     0.04712
+energi satu antarmuka 2 sqrt(2) eps / 3 = 0.02357

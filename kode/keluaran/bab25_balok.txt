@@ -1,0 +1,19 @@
+galat maks terhadap hasil kali tiga deret
+   grid          t = 10     t = 60     t = 300
+(20, 12, 8)     2.17e-03  6.37e-04  3.76e-05
+(40, 24, 16)    5.59e-04  1.60e-04  9.41e-06
+(80, 48, 32)    1.41e-04  4.01e-05  2.35e-06
+(160, 96, 64)   3.52e-05  1.00e-05  5.88e-07
+orde terakhir       2.00      2.00      2.00
+isi yang hilang 172.3678937733 cm^3
+lewat sisi      172.3678937733 cm^3
+bagian sisi x, y, z: [0.181 0.319 0.5  ]
+    t    pusat    pojok    rata-rata   tergumpal
+   10   0.9382   0.4993    0.8015      0.7804
+   30   0.6673   0.2952    0.5261      0.4752
+   60   0.3668   0.1532    0.2818      0.2258
+  120   0.1063   0.0438    0.0812      0.0510
+  240   0.0088   0.0036    0.0067      0.0026
+pusat mencapai 0.1 pada t = 122.9 s; tergumpal: 92.8 s
+faktor 1D di pusat, t = 60, beta    : [0.899 0.727 0.562]
+faktor 1D di pusat, t = 60, 100 beta: [0.634 0.189 0.019]

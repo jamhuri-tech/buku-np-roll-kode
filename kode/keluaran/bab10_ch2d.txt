@@ -1,0 +1,6 @@
+unknown 4096, nnz per baris: lap 5, lap(lap) 13
+BDF: nfev 1147, njev 12
+t = 0.000: massa +2.1e-18, e_h 0.25692, min/maks -0.177/+0.188
+t = 0.005: massa +6.4e-15, e_h 0.24507, min/maks -0.410/+0.374
+t = 0.010: massa +5.5e-15, e_h 0.20442, min/maks -0.911/+0.944
+t = 0.050: massa +5.4e-15, e_h 0.13014, min/maks -1.014/+1.026

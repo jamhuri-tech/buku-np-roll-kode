@@ -1,0 +1,14 @@
+lap3(tunak) maks: 6e-13
+mode vs DOP853:   9e-14   (nfev 737)
+vektor eigen vs DST-II: 2e-17
+batas N-N: nilai eigen terdekat ke nol 7e-13, DCT-II mode nol = 8.0 x jumlah
+panas 3D dengan pemisahan mode
+  N      titik    galat maks   orde   evaluasi RK45 (ramalan)
+ 16      12288    1.031e-03     -          334
+ 32      98304    2.600e-04    1.99       1336
+ 64     786432    6.513e-05    2.00       5346
+ 96    2654208    2.896e-05    2.00      12028
+Poisson, batas DNRDNR: galat maks dan rms, residu relatif
+  32   6.60e-04   1.44e-04   2e-15
+  64   1.77e-04   3.61e-05   5e-15
+ 128   4.60e-05   9.02e-06   8e-15

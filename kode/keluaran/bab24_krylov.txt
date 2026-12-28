@@ -1,0 +1,11 @@
+orde waktu SDIRK2 (N = 8): langkah, galat waktu, orde
+   10  6.83e-05    -
+   20  1.69e-05  2.02
+   40  4.20e-06  2.01
+   80  1.05e-06  2.00
+k = e^(x+y+z), sampai t = 0.2; langkah SDIRK2 = N / 2
+  N  langkah  galat      orde   cg/tahap  cg+mode/tahap  RK45 (nfev)
+  8     4    9.12e-03     -      33.0       18.5          4640
+ 16     8    2.31e-03   1.98     63.0       19.0         21140
+ 32    16    5.76e-04   2.01    113.2       17.2         89478 (ramalan)
+ 64    32    1.44e-04   2.00        -       15.2        357913 (ramalan)

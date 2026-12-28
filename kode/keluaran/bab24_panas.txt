@@ -1,0 +1,13 @@
+laju peluruhan eksak mu = 24.125700
+  N      titik   galat maks   ramalan     orde   nfev  nfev / N^2
+  8       1536   3.986e-03    3.986e-03    -       56   0.875
+ 16      12288   1.031e-03    1.031e-03   1.95    254   0.992
+ 24      41472   4.612e-04    4.612e-04   1.98    686   1.191
+ 32      98304   2.600e-04    2.600e-04   1.99   1214   1.186
+ 40     192000   1.665e-04    1.665e-04   2.00   1862   1.164
+memori puncak solve_ivp / ukuran u, N = 16
+  t_eval=[t_akhir]      20
+  t_eval 200 waktu     414
+  tanpa t_eval          87   (langkah  40)
+  per potongan          63   (irisan (6, 16, 32))
+  + gc.collect          21   (irisan (6, 16, 32))

@@ -1,0 +1,28 @@
+faktor sisi pusat (r_0 - dr/2) = 0.0
+u_rr + u_r/r dengan tiga isi um[0]: selisih 2e-13 dan 4e-08
+matriks vs np.roll: 1e-13
+simetri: |A - A^T| = 341, |WA - (WA)^T| = 3e-14
+-lap u = lambda u: galat relatif lambda (orde)
+   N   Nt     m = 0             m = 1             m = 2
+  10   20   3.15e-03 (  - )   7.38e-03 (  - )   2.17e-02 (  - )
+  20   40   7.88e-04 (2.00)   1.85e-03 (1.99)   5.47e-03 (1.99)
+  40   80   1.97e-04 (2.00)   4.64e-04 (2.00)   1.37e-03 (2.00)
+  80  160   4.93e-05 (2.00)   1.16e-04 (2.00)   3.43e-04 (2.00)
+-lap u = 1 + data batas: banyaknya titik dan galat maksimum
+     tangga              terpotong           polar
+     203  3.94e-02       203  2.01e-03       200  5.98e-03  
+     806  1.98e-02       806  5.70e-04       800  1.49e-03  
+    3220  1.06e-02      3220  1.52e-04      3200  3.79e-04  
+   12872  5.60e-03     12872  3.92e-05     12800  9.48e-05  
+polar, sekitar 3200 titik: pengaruh Nt / N
+   56 x  56: 7.87e-04
+   40 x  80: 3.79e-04
+   33 x  98: 2.89e-04
+   28 x 114: 4.14e-04
+   20 x 160: 8.27e-04
+polar: galat maksimum u_r di tepi
+   N   flux skema   orde   tiga titik   orde
+  20   1.39e-02       -    3.25e-02       - 
+  40   3.50e-03     1.99   2.03e-02     0.68
+  80   8.76e-04     2.00   1.11e-02     0.87
+ 160   2.20e-04     2.00   5.81e-03     0.94

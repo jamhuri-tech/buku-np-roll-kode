@@ -1,0 +1,22 @@
+suhu dinding tetap, Pe besar
+   N    lambda_1    Nu          galat Nu   orde
+   10   7.277856    3.657123    3.29e-04     - 
+   20   7.304652    3.656892    9.81e-05   1.75
+   40   7.311353    3.656819    2.55e-05   1.94
+   80   7.313028    3.656800    6.43e-06   1.99
+melangkah ke arah z, N = 80
+    z       Nu (suhu tetap)   Leveque   Nu (flux tetap)
+  0.0010     12.8259        13.5656     15.8259
+  0.0041      7.9563         8.4588      9.8917
+  0.0170      5.1383         5.2745      6.4265
+  0.0702      3.8189         3.2889      4.7025
+  0.2894      3.6568         2.0508      4.3651
+  1.0000      3.6568         1.3566      4.3639
+  acuan          3.6568                    4.3636
+  flux tetap: kalor terbawa di z = 1 1.000000 (eksak 1)
+difusi aksial ikut dihitung, 5 jari-jari di hilir loncatan
+   Pe    Nu (r, z)   Nu (nilai eigen)   suhu campur di z = 0
+     1   4.02789     4.02795            0.565
+     5   3.76743     3.76745            0.758
+    20   3.66841     3.66759            0.925
+  Pe = 0.01, nilai eigen: Nu = 4.1790

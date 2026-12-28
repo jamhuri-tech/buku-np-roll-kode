@@ -1,0 +1,6 @@
+kasus                 nfev  panggilan f  np.roll
+RK45, 16^3             572       572      3432
+RK45, 64^3             296       296      1776
+BDF, 96^2               26        37       148
+RK45, loop, 16^2        86        86         0
+selisih f_loop dan f: 2e-13

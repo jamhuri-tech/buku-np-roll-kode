@@ -1,0 +1,18 @@
+pipa berisolasi, 1 < r < b, beta = 0.5: kalor q per satuan D
+    b     q (N = 10)   q (N = 40)   eksak      orde
+  1.25   3.446312     3.446345     3.446347   2.00
+  1.50   3.613281     3.613506     3.613521   2.00
+  2.00   3.709583     3.710865     3.710950   2.00
+  3.00   3.553378     3.558943     3.559316   2.00
+  6.00   2.929391     2.954907     2.956664   1.99
+  tanpa isolasi: 3.141593
+cincin 1 < r < 2: lambda_1 = 9.753322
+  galat relatif (N = 10, 20, 40): -8.95e-03 -2.24e-03 -5.61e-04
+angin dari kiri, b = 2
+    t     masuk     keluar    tersimpan   d/dt tersimpan   selisih
+  0.1  14.13890   0.21389   2.53158     13.92502         2e-14
+  0.5   6.58195   2.33920   5.66378      4.24275         1e-14
+  2.0   3.42366   3.32866   7.25502      0.09501         9e-15
+  6.0   3.34662   3.34661   7.29462      0.00001         8e-15
+  tunak: masuk 3.34661, keluar 3.34661, selisih 9e-14
+  suhu permukaan luar: 0.440 (kiri) sampai 0.883 (kanan)

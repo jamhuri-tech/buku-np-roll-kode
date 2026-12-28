@@ -1,0 +1,17 @@
+matriks turunan untuk n = 2:
+[[ 1.5 -2.   0.5]
+ [ 0.5  0.  -0.5]
+ [-0.5  2.  -1.5]]
+   n   Chebyshev   np.roll   jarak titik terkecil
+   8   3.0e-02     1.8e-01   0.0761 (seragam 0.2500)
+  12   1.6e-03     9.6e-02   0.0341 (seragam 0.1667)
+  16   4.4e-05     5.8e-02   0.0192 (seragam 0.1250)
+  24   1.6e-08     2.6e-02   0.0086 (seragam 0.0833)
+  32   5.0e-12     1.5e-02   0.0048 (seragam 0.0625)
+  48   5.7e-15     6.4e-03   0.0021 (seragam 0.0417)
+  64   9.9e-15     3.6e-03   0.0012 (seragam 0.0312)
+jari-jari spektral operator u_xx pada [-1, 1], data nol
+   n   Chebyshev   0.048 n^4    np.roll     n^2
+  16   3.17e+03    3.15e+03    2.54e+02   2.56e+02
+  32   4.99e+04    5.03e+04    1.02e+03   1.02e+03
+  64   7.96e+05    8.05e+05    4.09e+03   4.10e+03

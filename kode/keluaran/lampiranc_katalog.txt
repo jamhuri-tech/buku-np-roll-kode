@@ -1,0 +1,36 @@
+parabolik
+  transport           cocok
+  mode + adveksi      cocok
+  Gauss 1D            cocok
+  Gauss 2D            cocok
+  Gauss 3D            cocok
+  erfc                cocok
+  lapisan             cocok
+  mode piringan       cocok
+  mode bola           cocok
+reaksi
+  Fisher-KPP          cocok
+  Nagumo              cocok
+  Allen-Cahn          cocok
+  Bratu               cocok
+  Burgers             cocok
+gelombang
+  berdiri             cocok
+  telegraf            cocok
+  balok               cocok
+  KdV                 cocok
+  sine-Gordon kink    cocok
+  breather            cocok
+  bola                cocok
+Schrodinger
+  paket Gauss         cocok
+  koheren             cocok
+  soliton NLS         cocok
+2D dan 3D
+  panas persegi       cocok
+  membran persegi     cocok
+  panas silinder      cocok
+  Laplace kotak       cocok
+  potensial silinder  cocok
+  Poiseuille          cocok
+  Taylor-Green        cocok

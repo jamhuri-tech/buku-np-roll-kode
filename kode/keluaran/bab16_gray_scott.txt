@@ -1,0 +1,14 @@
+phi = 0.035, mu = 0.065: seragam lain tidak ada
+phi = 0.04, mu = 0.06: seragam lain tidak ada
+phi = 0.03, mu = 0.055: seragam lain (0.4043, 0.2103), (0.5957, 0.1427)
+phi = 0.06, mu = 0.062: seragam lain (0.4560, 0.2675), (0.5440, 0.2243)
+uji grid (labirin), L = 0.5, benih Gauss, t = 100:
+  N =  64: nfev  1046, maks |v_N - v_N/2| = 7.872e-02
+  N = 128: nfev  1934, maks |v_N - v_N/2| = 1.481e-02
+  N = 256: nfev  8870, maks |v_N - v_N/2| = 3.438e-03
+N = 128, t = 500, RK45: langkah 79, nfev 506, njev 0, nlu 0
+N = 128, t = 500, BDF: langkah 102, nfev 268, njev 5, nlu 27
+bintik membelah : nfev 12920, v di [0.000, 0.392], median 0.000
+labirin         : nfev 13034, v di [0.000, 0.404], median 0.197
+lubang          : nfev 12980, v di [0.026, 0.302], median 0.230
+cacing          : nfev 13526, v di [0.000, 0.436], median 0.000

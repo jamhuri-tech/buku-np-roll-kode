@@ -1,0 +1,19 @@
+N = 12, RK45, rtol = 1e-6: langkah ditolak, nfev, selisih
+  t = 0.02  np.roll          0    20   0e+00
+  t = 0.02  out=, disalin    0    20   1e-06
+  t = 0.02  out=, buffer    20   230   2e-05
+  t = 0.10  np.roll         12   410   0e+00
+  t = 0.10  out=, disalin   13   416   4e-07
+  t = 0.10  out=, buffer    92  1094   8e-06
+N = 32, sampai t = 0.1: evaluasi atau langkah, galat waktu
+  RK45           rtol=1e-03    2294   1.8e-03
+  RK45           rtol=1e-06    3002   4.9e-07
+  RK45, out=     rtol=1e-03    2336   6.5e-04
+  RK45, out=     rtol=1e-06    3002   5.3e-07
+  RK23           rtol=1e-03    1517   8.1e-04
+  RK23           rtol=1e-06    1790   2.5e-07
+  DOP853         rtol=1e-03    2861   5.7e-05
+  DOP853         rtol=1e-06    2897   6.3e-08
+  SBDF2, mode    n = 20          20   5.4e-04
+  SBDF2, mode    n = 80          80   3.1e-05
+  SBDF2, mode    n = 320        320   1.9e-06

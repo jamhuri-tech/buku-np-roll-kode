@@ -1,0 +1,6 @@
+galat keadaan tunak:   konservatif  diperluas    salah
+  N =  25:            8.883e-04   9.053e-04   2.372e-01
+  N =  50:            2.267e-04   2.288e-04   2.372e-01
+  N = 100:            5.725e-05   5.751e-05   2.372e-01
+  N = 200:            1.438e-05   1.442e-05   2.372e-01
+flux tunak: min 0.2312726930, max 0.2312726930, eksak 0.2313035285

@@ -1,0 +1,5 @@
+   N   galat maks   orde   perubahan energi relatif
+  50   7.720e-02     -     -6.0e-12
+ 100   2.004e-02    1.95   -1.0e-11
+ 200   4.893e-03    2.03   -1.2e-11
+ 400   1.220e-03    2.00   -1.3e-11

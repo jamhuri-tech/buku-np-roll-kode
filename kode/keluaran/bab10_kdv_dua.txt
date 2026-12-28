@@ -1,0 +1,4 @@
+pergeseran fase teori: cepat +1.0986, lambat -2.1972
+    N   galat maks   geser cepat   geser lambat     nfev
+  400   5.744e-01     +1.1104       -2.1826      27974
+  800   1.461e-01     +1.1010       -2.1926      62942

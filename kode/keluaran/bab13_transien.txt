@@ -1,0 +1,12 @@
+N = 50: lambda_1 = 14.3332 (pi^2 * 1.5 = 14.8044)
+tol      t_henti   nfev  njev  |u - u_bar|  rasio/tol
+1e-03    0.651    527     2   6.98e-05    0.070
+1e-05    0.978    547     2   6.98e-07    0.070
+1e-07    1.301    557     2   6.95e-09    0.069
+1e-09   27.733    585     2   6.98e-11    0.070
+RK45, tol 1e-5: t_henti 5.000, nfev 197324, max|u_t| akhir 1.8e-02
+uji orde terhadap solusi eksak (tol 1e-10):
+  N =  25: galat 2.435e-05  
+  N =  50: galat 6.089e-06  orde 2.00
+  N = 100: galat 1.522e-06  orde 2.00
+  N = 200: galat 3.806e-07  orde 2.00

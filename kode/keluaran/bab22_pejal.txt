@@ -1,0 +1,17 @@
+matriks vs np.roll: 2e-15
+simetri: |A - A^T| = 192.0, |WA - (WA)^T| = 3e-14
+mode Bessel kali sinus, t = 0.05: galat maksimum (orde)
+                          N = 10      N = 20             N = 40
+  u = 0 di semua tepi     1.18e-03    2.97e-04 (1.99)    7.44e-05 (2.00)
+  terisolasi              4.65e-03    1.17e-03 (1.99)    2.94e-04 (2.00)
+  putaran v, v = 0        1.20e-03    3.00e-04 (2.00)    7.52e-05 (2.00)
+kaleng, u = 1 di awal: galat maksimum terhadap hasil kali deret
+   N    t = 0.02   t = 0.1    t = 0.5    u di pusat, t = 0.5
+   10   2.63e-02   4.35e-03   6.61e-04   0.05168
+   20   6.55e-03   1.09e-03   1.65e-04   0.05144
+   40   1.60e-03   2.72e-04   4.14e-05   0.05138
+solusi diskret 2D vs hasil kali dua solusi diskret 1D: 6e-09
+waktu sampai u = 0.1 di pusat (r^2/D):
+  kaleng            0.410
+  silinder panjang  0.480
+rata-rata suhu t = 0.5: berbobot r 0.01414, tanpa bobot 0.02002

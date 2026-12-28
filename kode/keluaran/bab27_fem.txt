@@ -1,0 +1,10 @@
+K u + h^2 lap2(u): maks 4.4e-16
+keliling bunga 7.1282
+elemen hingga                       tangga
+  n  simpul   maks orde     rms orde    N    maks  keliling
+  8     217 8.5e-03  nan 1.5e-03  nan   16 3.4e-01   8.7000
+ 16     817 2.6e-03 1.70 3.7e-04 2.07   32 4.8e-01   9.1500
+ 32    3169 7.9e-04 1.73 9.1e-05 2.02   64 3.0e-01   9.0000
+ 64   12481 2.3e-04 1.77 2.3e-05 2.01  128 2.9e-01   9.0375
+kalor awal 0.156819, perubahan relatif 2.7e-15
+laju luruh 2.9764, nilai eigen terkecil 2.9763

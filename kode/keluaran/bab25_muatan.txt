@@ -1,0 +1,11 @@
+green: selisih dua nilai tau 2e-14
+bagian teratur di muatan w(x0) = -0.198562
+  N    galat r>0.2   orde   u di muatan   h (u - w)   r_e / h   flux keluar
+  9    2.642e-02             2.07191    0.252275   0.31544   1.0000000000
+ 27    2.586e-03    2.12     6.62477    0.252716   0.31489   1.0000000000
+ 81    3.119e-04    1.93    20.27261    0.252730   0.31487   1.0000000000
+flux dari kotak yang memuat muatan:   1.000000000000
+flux dari kotak yang tidak memuatnya: 0.000000000000
+muatan di (0.3, 0.55, 0.25): galat maks r > 0.2
+  sel terdekat  1.25e-01  5.80e-02  2.26e-02  1.27e-02
+  trilinear     2.90e-02  3.02e-03  1.55e-03  2.77e-04

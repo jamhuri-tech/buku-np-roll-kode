@@ -1,0 +1,10 @@
+keadaan koheren, a = 3.0, galat maks di t = 4 pi (dua periode)
+  N = 100: galat 8.99e-01  nfev   5318  
+  N = 200: galat 2.48e-01  nfev   6170  orde 1.86
+  N = 400: galat 6.17e-02  nfev  32366  orde 2.01
+  N = 800: galat 1.54e-02  nfev  82754  orde 2.00
+N = 400: max |<x> - a cos t| = 5.76e-02
+  energi awal 4.99992189, teori (1 + a^2) / 2 = 5.00000000
+  energi: max |de| = 1.9e-14
+  norma: max |dnorma| = 4.3e-15
+  |u| di batas x = +-10: 2.4e-11

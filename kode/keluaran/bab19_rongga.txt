@@ -1,0 +1,27 @@
+kap  negatif  metode      info  iterasi  puncak res  residu    |u-u_dst|
+  2        0  cg             0      210     5.0e-01  1e-09      4e-12
+  2        0  minres         0      230     4.5e-01  2e-11      2e-13
+  2        0  gmres(50)      0      550     5.6e-03  1e-09      1e-10
+  2        0  spsolve                                2e-15      1e-17
+ 12        8  cg             0      325     2.1e+01  9e-10      1e-12
+ 12        8  minres         0      322     4.5e-01  5e-11      2e-13
+ 12        8  gmres(50)     40     2000     4.3e-02  3e-04      3e-05
+ 12        8  spsolve                                5e-15      1e-16
+ 30       64  cg             0      667     9.4e+01  7e-10      1e-12
+ 30       64  minres         0      653     4.7e-01  7e-11      5e-13
+ 30       64  gmres(50)     40     2000     7.2e-02  3e-03      3e-04
+ 30       64  spsolve                                5e-15      4e-17
+dua mode, kap = 5.8758: b.Ab / |b||Ab| = -3e-16
+  cg      info 2000  residu 2e+11
+  minres  info    0  residu 6e-11
+galat solusi manufaktur:
+kap^2       N=16      N=32      N=64      N=128     N=256
+    4    1.36e-04  3.41e-05  8.52e-06  2.13e-06  5.33e-07
+  orde                 2.00      2.00      2.00      2.00
+  144    4.82e-05  1.08e-05  2.66e-06  6.61e-07  1.65e-07
+  orde                 2.16      2.02      2.01      2.00
+   98    4.81e-04  5.06e-03  1.16e-04  2.36e-05  5.65e-06
+  orde                -3.40      5.45      2.29      2.06
+lambda_13 diskret: 96.125  98.048  98.534  98.655  98.686   kontinu 98.696
+puncak kurva teredam: [ 4.44  7.02  8.88  9.93 11.32 12.95 14.04]
+pi sqrt(m^2 + n^2):   [ 4.44  7.02  8.89  9.93 11.33 12.95 13.33 14.05]

@@ -1,0 +1,8 @@
+   N  u(1/2,1/2)-1/4  galat total  galat y<=3/4  orde  muatan atas  jumlah
+  16        -4.1e-13     7.22e-03      2.48e-03             3.3863  -1e-12
+  32        -9.1e-13     7.18e-03      6.87e-04  1.85       4.2693   6e-12
+  64         3.8e-13     7.18e-03      1.74e-04  1.98       5.1519   3e-11
+ 128         1.6e-12     7.18e-03      4.36e-05  1.99       6.0345   2e-11
+ 256        -3.5e-12     7.18e-03      1.09e-05  2.00       6.9170  -2e-11
+tambahan muatan per penggandaan N: teori 0.8825
+data batas acak: batas [-0.9884, 0.9923], dalam [-0.4124, 0.4872]

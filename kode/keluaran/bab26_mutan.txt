@@ -1,0 +1,12 @@
+mutan                    seragam   sinus: galat  orde   kuat: galat  orde
+program asli             0.0e+00     1.0e-03   1.94     1.3e-03   1.91
+tanda adveksi            0.0e+00     1.0e-03   1.94     2.6e-02  -0.06
+adveksi beda maju        0.0e+00     1.0e-03   1.94     5.2e-03   0.88
+langkah sumbu x saja     0.0e+00     1.0e-03   1.94     8.3e-02   0.04
+k di titik, bukan sisi   0.0e+00     1.0e-03   1.94     3.7e-02  -0.07
+Dirichlet ala titik      0.0e+00     4.3e-02   0.53     2.2e-02   0.71
+tanda data Neumann       0.0e+00     1.0e-03   1.94     7.0e-01  -0.20
+Robin: faktor 2 hilang   1.6e+01     1.0e-03   1.94     4.3e-01  -0.15
+sisi plus = sisi minus   0.0e+00     1.0e-03   1.94     8.5e-01  -0.26
+data batas beku          0.0e+00     1.0e-03   1.94     1.3e-01  -0.12
+rata-rata geometrik k    0.0e+00     1.0e-03   1.94     1.3e-03   1.92

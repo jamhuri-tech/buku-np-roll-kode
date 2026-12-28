@@ -1,0 +1,19 @@
+dinding logam dan isolasi: kalor per satuan panjang
+   N    harmonik    galat     orde    aritmetik   galat     orde
+   10   0.0111924   6.6e-04     -     0.0120869   7.9e-02     - 
+   20   0.0111980   1.7e-04   2.00    0.0116284   3.8e-02   1.05
+   40   0.0111994   4.1e-05   2.00    0.0114106   1.9e-02   1.02
+   80   0.0111997   1.0e-05   2.00    0.0113043   9.3e-03   1.01
+  eksak 0.0111998; pipa telanjang 0.0752336
+dengan klem: kalor total separuh ruas, 0 < z < 2
+     grid     masuk       keluar      tambahan   setara panjang
+   20 x  40  0.0461344   0.0461344   0.023735   2.12
+   40 x  80  0.0465471   0.0465471   0.024147   2.16
+   80 x 160  0.0467045   0.0467045   0.024305   2.17
+  suhu permukaan: 0.974 di klem, 0.090 di z = 2
+pemanasan, N = 40: jarak ke keadaan tunak dan neraca kalor
+     t    jarak     masuk     keluar    tersimpan   selisih
+   0.1   9.3e-01   2.32928   0.00070   2.32858     4e-16
+   1.0   4.5e-01   0.26634   0.02108   0.24525     3e-17
+  10.0   4.4e-03   0.04676   0.04632   0.00044     3e-18
+  60.0   1.8e-10   0.04655   0.04655   0.00000     4e-18

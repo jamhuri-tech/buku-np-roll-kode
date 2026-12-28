@@ -1,0 +1,9 @@
+BDF: 6324 langkah, nfev 27933, njev 1667
+lambda terbesar ~ 16 eps^2/dx^4 = 1.0e+07
+massa awal 0.200000000000, perubahan maks 7.0e-14
+kenaikan e_h terbesar antar langkah: 6.9e-18
+neraca e_h(t) - e_h(0) + int q dt: maks 1.2e-07 (e_h(0) = 0.2735)
+t = 1000: 2 antarmuka di x = [0.191 0.591]
+e_h akhir 0.037673, n * 2 sqrt(2) eps / 3 = 0.037712
+fraksi fase u > 0: 0.600, aturan tuas (1 + rerata)/2 = 0.600
+profil antarmuka tengah vs tanh: galat maks 1.9e-03

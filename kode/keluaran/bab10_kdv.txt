@@ -1,0 +1,8 @@
+invarian eksak (massa, momentum, energi): [2.       0.666667 0.2     ]
+    N   galat maks   orde     dmassa    dmomen    denergi    nfev
+  100   1.759e-02            1.1e-15  -5.7e-14   -3.0e-06    2642
+  200   4.397e-03    2.00    1.8e-15   1.0e-15   -1.4e-07    6578
+  400   1.078e-03    2.03   -6.7e-16  -1.2e-15   -8.0e-09   52646
+invarian diskret N = 400, t = 0: [2.       0.666667 0.20004 ]
+N = 200, t = 100, Zabusky-Kruskal: dmomentum =  -1.1e-14
+N = 200, t = 100, naif           : dmomentum =   7.4e-06

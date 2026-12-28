@@ -1,0 +1,16 @@
+besaran                      |dq/dt - harapan| / skala
+panas: jumlah u              3e-17
+panas: jumlah u^2 / 2        2e-16
+transport sentral: u^2       0e+00
+telegraf: e                  1e-17
+sine-Gordon: e               0e+00
+KdV: jumlah u                1e-17
+KdV: jumlah u^2              6e-17
+NLS: jumlah |u|^2            4e-17
+NLS: h                       7e-17
+Cahn-Hilliard: jumlah u      8e-18
+Cahn-Hilliard: e             0e+00
+nilai eigen ux   : galat relatif 5e-15
+nilai eigen uxx  : galat relatif 4e-14
+nilai eigen uxxx : galat relatif 4e-14
+nilai eigen uxxxx: galat relatif 6e-13

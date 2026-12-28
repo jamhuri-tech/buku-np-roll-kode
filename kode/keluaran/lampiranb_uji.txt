@@ -1,0 +1,27 @@
+[args bukan tuple]
+  TypeError: Supplied 'args' cannot be unpacked. Please supply `args`
+  as a tuple (e.g. `args=(2.0,)`)
+[t_eval di luar selang]
+  ValueError: Values in `t_eval` are not within `t_span`.
+[y0 dua dimensi]
+  ValueError: `y0` must be 1-dimensional.
+[y0 real, f kompleks]
+  ComplexWarning: Casting complex values to real discards the imaginary part
+  status 0, t = 3.142, y = [1.]
+[y0 kompleks]
+  status 0, t = 3.142, y = [-0.9999-0.0007j]
+[LSODA, y0 kompleks]
+  ValueError: `y0` is complex, but the chosen solver does not support
+  integration in a complex domain.
+[argumen tidak dikenal]
+  UserWarning: The following arguments have no effect for a chosen solver: 
+  status 0, t = 1, y = [0.3681]
+[rtol terlalu kecil]
+  UserWarning: At least one element of `rtol` is too small. Setting `rtol =
+  status 0, t = 1, y = [0.3679]
+[solusi meledak di t = 1]
+  status -1, t = 0.9999, y = [4.91075941e+14]
+
+sumber singkat: y(100) eksak 0.088623
+  {}                   y = 0.000000, nfev 56
+  {'max_step': 0.05}   y = 0.088623, nfev 12266

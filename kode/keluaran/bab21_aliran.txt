@@ -1,0 +1,7 @@
+sisa lap_log untuk data batas acak: 2e-14
+aliran potensial, 1 < r < 20, sirkulasi 5
+   Nt   Ns   galat psi  orde   galat laju  orde   seret    angkat
+   32   14   2.05e-02     -    1.35e-02      -    2e-15   4.96632
+   64   30   5.76e-03   1.83   3.14e-03    2.10   6e-15   4.99214
+  128   60   1.37e-03   2.08   8.01e-04    1.97   2e-14   4.99800
+  256  121   3.41e-04   2.00   2.00e-04    2.00   2e-14   4.99950

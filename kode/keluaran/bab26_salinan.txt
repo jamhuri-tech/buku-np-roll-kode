@@ -1,0 +1,5 @@
+versi           selisih   memori sementara / ukuran u
+np.roll         0e+00     5.00
+irisan          3e-16     2.05
+irisan, out=    3e-16     0.09
+blok, out=      3e-16     0.09

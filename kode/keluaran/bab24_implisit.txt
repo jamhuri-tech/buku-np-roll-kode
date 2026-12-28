@@ -1,0 +1,24 @@
+pola: sama dengan matriks?   warna SciPy   warna (i+2j+3k) mod 7
+  (6, 7, 8)     True               14           7, sah: True
+  (14, 14, 14)  True               15           7, sah: True
+memori (MB): matriks A, lalu LU dengan tiga urutan
+   N   titik      A     COLAMD   MMD(A+A^T)   belah
+   8     512    0.04       0.5       0.3        0.4
+  12    1728    0.13       3.7       1.8        2.7
+  16    4096    0.33      15.5       7.3        9.5
+  20    8000    0.64      46.5      20.8       25.4
+  24   13824    1.12         -      48.7       56.7
+  28   21952    1.79         -      98.5      110.9
+  pangkat terakhir COLAMD: 1.64
+  pangkat terakhir MMD: 1.52
+  pangkat terakhir belah: 1.45
+  N  t akhir  metode               galat     nfev  panggilan  LU
+ 12    0.1    RK45               8.43e-04     308     308     0
+ 12    0.1    BDF, jac_sparsity  8.43e-04     144     159    16
+ 12    0.1    BDF, jac = A       8.43e-04     144     144    16
+ 16    0.1    RK45               4.79e-04     596     596     0
+ 16    0.1    BDF, jac_sparsity  4.79e-04     146     162    16
+ 16    0.1    BDF, jac = A       4.79e-04     146     146    16
+ 16    1.0    RK45               3.24e-09    6440    6440     0
+ 16    1.0    BDF, jac_sparsity  5.55e-11     280     296    28
+ 16    1.0    BDF, jac = A       5.55e-11     280     280    28

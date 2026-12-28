@@ -1,0 +1,16 @@
+balon meletus, 0 < r < 5, t = 3: galat maksimum u
+   N   v = r u     orde   flux        orde
+ 100   3.70e-02     -    3.73e-02     - 
+ 200   1.54e-02   1.27   1.54e-02   1.27
+ 400   4.72e-03   1.70   4.74e-03   1.70
+ 800   1.23e-03   1.94   1.24e-03   1.94
+domain 0 < r < 3, t = 5: |u| maksimum yang tersisa
+   N   v_r = -v_t   v = 0
+  60   6.14e-02     2.58e+00
+ 120   4.39e-02     3.64e+00
+ 240   2.16e-02     4.31e+00
+ 480   7.00e-03     4.49e+00
+tekanan di r = 3.01 pada t = 5, 6, 7:
+  1 dimensi   0.00000   0.00000   0.00000
+  2 dimensi  -0.04522  -0.02285  -0.01441
+  3 dimensi   0.00000  -0.00000  -0.00000

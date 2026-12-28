@@ -1,0 +1,26 @@
+A (dx = dy = 1), baris r = i * ny + k:
+-4  1  0  1  0  0  0  0  0  0  0  0
+ 1 -4  1  0  1  0  0  0  0  0  0  0
+ 0  1 -4  0  0  1  0  0  0  0  0  0
+ 1  0  0 -4  1  0  1  0  0  0  0  0
+ 0  1  0  1 -4  1  0  1  0  0  0  0
+ 0  0  1  0  1 -4  0  0  1  0  0  0
+ 0  0  0  1  0  0 -4  1  0  1  0  0
+ 0  0  0  0  1  0  1 -4  1  0  1  0
+ 0  0  0  0  0  1  0  1 -4  0  0  1
+ 0  0  0  0  0  0  1  0  0 -4  1  0
+ 0  0  0  0  0  0  0  1  0  1 -4  1
+ 0  0  0  0  0  0  0  0  1  0  1 -4
+|A_op - (A_x kron I + I kron A_y)| = 0.0e+00
+n=30 5 titik periodik=False nnz 4380  maks 1  group_columns 10
+n=30 5 titik periodik=True  nnz 4500  maks 1  group_columns 10
+n=30 9 titik periodik=False nnz 7744  maks 1  group_columns 16
+n=30 9 titik periodik=True  nnz 8100  maks 1  group_columns 17
+n=31 5 titik periodik=False nnz 4681  maks 1  group_columns 10
+n=31 5 titik periodik=True  nnz 4805  maks 3  group_columns 10
+n=31 9 titik periodik=False nnz 8281  maks 1  group_columns 16
+n=31 9 titik periodik=True  nnz 8649  maks 3  group_columns 17
+  m     jac_sparsity  nfev  njev  nlu  panggilan f  galat
+  961         tidak    82     1   11         1044  4.2e-07
+  961            ya    82     1   11           93  4.2e-07
+ 3969            ya    82     1   11           93  4.2e-07

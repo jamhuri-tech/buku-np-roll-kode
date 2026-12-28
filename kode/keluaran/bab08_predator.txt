@@ -1,0 +1,9 @@
+nfev 4469, njev 1
+c_min = 2 sqrt(Dv b (1 - a)) = 1.5492
+    t   laju terukur   c_min - 3/(2 lam t)
+   50     1.5156          1.5105
+  100     1.5339          1.5298
+  200     1.5425          1.5395
+di belakang muka (x < 150):
+  maks |u - a| = 1.2e-11, maks |v - (1 - a)| = 3.0e-11
+di depan muka: min u = 1.000000

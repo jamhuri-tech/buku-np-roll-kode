@@ -1,0 +1,8 @@
+c = 1     : galat 3.83e-04, nfev  764, massa 1.253314 (eksak 1.253314)
+c = -0.5  : galat 1.91e-04, nfev  404, massa 1.253314 (eksak 1.253314)
+peluruhan : galat 4.61e-05, nfev  740, massa 0.062399 (eksak 0.062399)
+sumber    : galat 4.61e-05, nfev  632, massa 3.229775 (eksak 3.229775)
+uji orde, c = 1, t = t_akhir:
+  N = 100: galat 6.07e-03
+  N = 200: galat 3.83e-04
+  N = 400: galat 2.40e-05

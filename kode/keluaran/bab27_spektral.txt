@@ -1,0 +1,19 @@
+turunan exp(sin x), galat maksimum
+   N   np.roll   FFT
+   4   2.5e-01   1.8e-01
+   8   3.4e-01   4.3e-03
+  12   1.7e-01   3.8e-05
+  16   9.4e-02   1.8e-07
+  20   6.5e-02   5.0e-10
+  24   4.5e-02   9.5e-13
+  32   2.6e-02   3.1e-15
+  48   1.2e-02   6.4e-15
+  64   6.5e-03   9.2e-15
+soliton KdV pada t = 10, galat maksimum
+   N   np.roll   nfev      FFT      nfev
+  64   9.8e-02     794   3.8e-04    8906
+  96   4.3e-02    1958   7.5e-07   16778
+ 128   2.4e-02    3494   4.1e-09   20930
+ 192   1.1e-02    6626   1.9e-13   22250
+ 256   6.1e-03    9110   1.9e-13   22718
+np.roll perlu N sekitar 313127 untuk galat FFT pada N = 128

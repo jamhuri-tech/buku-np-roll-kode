@@ -1,0 +1,22 @@
+  sel/cm       titik   galat maks   orde   galat di atas   orde
+       4        3072   6.020e-02          2.798e-02          
+       8       24576   2.835e-02   1.09   7.077e-03      1.98
+      16      196608   1.379e-02   1.04   1.774e-03      2.00
+      32     1572864   6.803e-03   1.02   4.436e-04      2.00
+letak galat maks: x = 3.984, y = 2.984
+daya keluar di sisi atas: 20.000000000 W
+rata-rata per bidang vs rumus 1D: 4e-11 K
+suhu di tengah keping 11.623 K, rata-rata sisi bawah 8.542 K
+keping digeser: galat maks di sisi atas
+  sel terdekat  8.51e-02  7.57e-02  1.90e-02  1.87e-02
+  bagian sel    1.64e-02  2.77e-03  1.06e-03  1.76e-04
+    t (s)   di keping   rata-rata   tergumpal
+     0.1     0.8795      0.0175      0.0175
+     0.3     1.4844      0.0525      0.0523
+     1.0     2.2364      0.1738      0.1732
+     3.0     3.0545      0.5109      0.5088
+    10.0     4.4324      1.5861      1.5785
+    30.0     6.8595      3.9200      3.8951
+   100.0    10.3432      7.3860      7.3129
+   300.0    11.3826      8.4212      8.3180
+  1000.0    11.3990      8.4375      8.3333

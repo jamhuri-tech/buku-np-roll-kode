@@ -1,0 +1,12 @@
+J = [[0.8, 1.0], [-1.8, -1.0]], tr J = -0.20, det J = 1.00
+pita: 400.0 < kappa^2 < 1000.0, terbaik 637.1, sigma maks 0.05719
+mode diskret tak stabil: 53; terbaik (m, n) = (4, 7), sigma = 0.05719
+mode (7, 3): laju terukur 0.053668, diskret 0.053667, kontinu 0.054171
+pola: nfev 837, njev 12, nlu 88
+t      min u   maks u
+   0  0.9965  1.0034
+ 100  0.9400  1.0622
+ 150  0.5434  1.5218
+ 200  0.4461  1.6976
+1000  0.5107  1.6917
+t = 1000: mode dominan (8, 0), kappa^2 = 631.7; daya di dalam pita 0.993

@@ -1,0 +1,29 @@
+# Gaya gambar buku: terbaca otomatis jika script dijalankan dari folder kode/
+# Lebar teks 123 mm = 4.843 in; font 8 pt (setara \scriptsize pada badan 11 pt)
+figure.figsize      : 4.843, 2.3
+figure.dpi          : 150
+savefig.dpi         : 300
+savefig.format      : pdf
+savefig.bbox        : standard
+figure.constrained_layout.use : True
+
+text.usetex         : True
+text.latex.preamble : \usepackage[T1]{fontenc}\usepackage{newpxtext,newpxmath}
+font.family         : serif
+font.size           : 8
+axes.titlesize      : 8
+axes.labelsize      : 8
+xtick.labelsize     : 8
+ytick.labelsize     : 8
+legend.fontsize     : 8
+
+axes.linewidth      : 0.6
+lines.linewidth     : 1.0
+xtick.major.width   : 0.6
+ytick.major.width   : 0.6
+xtick.direction     : in
+ytick.direction     : in
+axes.grid           : False
+legend.frameon      : False
+legend.handlelength : 1.8
+image.cmap          : viridis

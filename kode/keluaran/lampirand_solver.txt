@@ -1,0 +1,3 @@
+pola sama dengan entri tak nol A: True
+jac_sparsity status 1, berhenti t = 0.725, galat 5.1e-08
+jac          status 1, berhenti t = 0.725, galat 5.1e-08

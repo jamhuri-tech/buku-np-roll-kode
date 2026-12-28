@@ -1,0 +1,20 @@
+uji orde: data batas eksak di sisi luar dan di lubang, t = 1
+   N   aktif   nfev  galat maks  orde
+  16     200     90  1.531e-04   
+  32     880     86  3.885e-05   1.98
+  64    3680     84  9.775e-06   1.99
+pipa panas: neraca kalor, N = 64
+   t     maks u   masuk    keluar   dE/dt    selisih
+ 0.00  0.0000   6.8000  -0.0000   6.8000     9e-16
+ 0.02  0.8035   1.5036   0.0000   1.5036    -2e-16
+ 0.10  0.9026   0.8075   0.0451   0.7624     3e-16
+ 0.30  0.9326   0.5684   0.3285   0.2399     3e-16
+ 1.00  0.9423   0.4878   0.4842   0.0037    -5e-16
+ 3.00  0.9424   0.4866   0.4866   0.0000     1e-15
+tunak: kalor per satuan panjang pipa dibagi D
+  N =  16  4.98336  ekstrapolasi 
+  N =  32  4.89890  ekstrapolasi 4.84332
+  N =  64  4.86591  ekstrapolasi 4.84420
+  N = 128  4.85292  ekstrapolasi 4.84437
+  N = 256  4.84778  ekstrapolasi 4.84441
+  rumus dua lingkaran setara  4.8472

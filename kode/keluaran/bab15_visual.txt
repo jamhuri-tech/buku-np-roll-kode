@@ -1,0 +1,5 @@
+m = 6561, nfev = 166, galat maks = 2.3e-03
+massa: awal 0.012566, akhir 0.012566
+min/maks u(t=0)  : -0.800 / 1.000
+min/maks u(t=2)  : -0.084 / 0.108
+animasi: animasi/bab15_dua_kutub.gif, 41 bingkai

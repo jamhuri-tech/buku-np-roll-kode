@@ -1,0 +1,17 @@
+difusivitas efektif D_ef / D = (d ragam / dt) / 2, t = 1 sampai 1.2
+    Pe    N   Nz    D_ef / D    1 + Pe^2/48   selisih   massa
+     2    8  128     1.08327     1.08333     -5.6e-05   0e+00
+     2   16  256     1.08333     1.08333     -3.5e-06   2e-16
+     2   32  512     1.08333     1.08333     -2.3e-07   2e-16
+    10    8  128     3.08182     3.08333     -4.9e-04   0e+00
+    10   16  256     3.08324     3.08333     -3.1e-05   2e-16
+    10   32  512     3.08333     3.08333     -2.0e-06   0e+00
+    50    8  128    53.04557    53.08333     -7.1e-04   0e+00
+    50   16  256    53.08095    53.08333     -4.5e-05   0e+00
+    50   32  512    53.08318    53.08333     -2.9e-06   2e-16
+Pe = 50: rata-rata penampang dibandingkan dengan Gauss
+  t = 0.02: ragam   15.94, selisih maksimum / puncak 0.000
+  t = 0.10: ragam   20.86, selisih maksimum / puncak 0.014
+  t = 0.30: ragam   40.59, selisih maksimum / puncak 0.069
+  t = 1.00: ragam  114.82, selisih maksimum / puncak 0.057
+  t = 1.20: ragam  136.05, selisih maksimum / puncak 0.052

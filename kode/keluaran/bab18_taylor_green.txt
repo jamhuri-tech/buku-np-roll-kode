@@ -1,0 +1,18 @@
+diam: a0 = 0.0, b0 = 0.0
+    N   galat maks  orde   thd sistem PDB   tanda salah
+   16   4.192e-03                 4.4e-15      4.19e-03
+   32   1.051e-03   2.00          1.3e-10      1.05e-03
+   64   2.630e-04   2.00          5.2e-12      2.63e-04
+  128   6.576e-05   2.00          1.3e-11              
+bergerak: a0 = 1.0, b0 = 0.5
+    N   galat maks  orde   thd sistem PDB   tanda salah
+   16   8.214e-02                 3.5e-11      8.21e-02
+   32   2.096e-02   1.97          3.2e-11      2.10e-02
+   64   5.267e-03   1.99          8.4e-09      5.27e-03
+  128   1.317e-03   2.00          2.8e-10              
+manufaktur: a0 = 0.0, b0 = 0.0
+    N   galat maks  orde   thd sistem PDB   tanda salah
+   16   1.413e-01                              2.23e+00
+   32   3.877e-02   1.87                       2.42e+00
+   64   9.924e-03   1.97                       2.45e+00
+  128   2.490e-03   1.99                               

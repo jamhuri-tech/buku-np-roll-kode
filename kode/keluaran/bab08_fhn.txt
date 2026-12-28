@@ -1,0 +1,7 @@
+ukuran sistem 2002, nnz pola 8004
+laju muka Nagumo sqrt(D/2)(1 - 2a) = 0.5657
+   eps    laju pulsa   (c0 - laju)/c0   puncak v   nfev  njev
+  0.010    0.4347         0.232         0.771  2247    18
+  0.005    0.5183         0.084         0.917  2411    15
+  0.002    0.5484         0.031         0.965  2362     5
+  0.001    0.5572         0.015         0.981  1915     3

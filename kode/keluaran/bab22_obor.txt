@@ -1,0 +1,11 @@
+obor berputar, N = 24, sampai t = 0.5
+  omega   nfev   kalor / masukan - 1   suhu puncak   beda sekeliling
+    0.00   6158        4e-16             0.6029        0.5884
+   12.57   6242        9e-16             0.3755        0.3176
+  125.66   6086        9e-16             0.2036        0.0926
+  suhu rata-rata akhir 0.0796
+mode bunyi (1, 1, 1): omega = 2.42020
+   N    galat t = 2   orde   nfev tersaring   nfev penuh
+    8   8.99e-03        -         473            509
+   16   2.26e-03      1.99        701           1613
+   32   5.65e-04      2.00       1085              -

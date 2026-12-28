@@ -1,0 +1,8 @@
+geser teori: soliton 1 +0.5449, soliton 2 -0.8174
+N = 800, t = 16: puncak 1 di 8.5293, puncak 2 di -8.8094
+  geser terukur (thd soliton tunggal, grid sama): +0.5438, -0.8190
+  tinggi puncak: 1.2011, 0.8004 (awal 1.2, 0.8)
+  n, p, h awal  = 3.999997, 0.798810, 1.251901
+  n, p, h teori = 4.000000, 0.800000, 1.253333
+  perubahan maks: |dn| 8.8e-14, |dp| 1.2e-03, |dh| 7.6e-11
+  p_h(16) - p_h(0) = -3.8e-06

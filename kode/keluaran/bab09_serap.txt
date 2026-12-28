@@ -1,0 +1,11 @@
+batas kanan               N   sisa energi di [0, L] pada t = 2
+Sommerfeld              100   2.36e-05
+Sommerfeld              200   1.47e-06
+Sommerfeld              400   9.16e-08
+Sommerfeld              800   5.72e-09
+spons, sigma maks      0  400   1.00e+00
+spons, sigma maks      2  400   5.23e-01
+spons, sigma maks     10  400   4.06e-02
+spons, sigma maks     40  400   3.89e-03
+spons, sigma maks    200  400   1.71e-02
+spons, sigma maks   1000  400   5.92e-02

@@ -1,0 +1,5 @@
+-lap2(psi) - w: 5e-15
+jumlah 1   J (relatif): 1e-18
+jumlah psi J (relatif): 9e-18
+jumlah w   J (relatif): 1e-17
+lap_potong pada polinom harmonik: 4e-13

@@ -1,0 +1,11 @@
+   N    cg  cg+M  gmres  gmres(20)  |cg - spsolve|  galat
+ 100   289    99     99      2000*   1.2e-14        1.73e-04
+ 200   784   199    199      2000*   5.0e-14        4.32e-05
+ 400  1885   399    399      2000*   1.5e-13        1.08e-05
+ 800  4223   799    799      2000*   1.2e-12        2.70e-06
+periksa matvec: |A v - A_m v| / |A_m v| = 2.1e-16
+Neumann murni, N = 200: dx * jumlah s = 2.50e-05
+  langsung  : info 400, iterasi 400, residu 2.5e+13, galat 1.3e+09
+  tak cocok : info 400, iterasi 400, residu 9.3e+17, galat 1.1e+14
+  diproyeksi: info   0, iterasi  99, residu 8.5e-13, galat 2.1e-06
+  spsolve: MatrixRankWarning, semua hingga: False

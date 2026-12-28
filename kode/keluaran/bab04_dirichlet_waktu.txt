@@ -1,0 +1,7 @@
+sukses: True  nfev: 3272  njev: 1
+   N   galat maks (11 <= t <= 12)  orde
+  50   5.448e-04                      -
+ 100   1.371e-04                   1.99
+ 200   3.503e-05                   1.97
+kedalaman penetrasi sqrt(2D/omega) = 0.1784
+amplitudo di x = 0.2: 0.3259  (exp(-x/delta) = 0.3260)

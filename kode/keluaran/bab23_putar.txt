@@ -1,0 +1,11 @@
+matahari berputar, beta = 1, dari solusi berulang sampai t = 0.25
+galat maksimum (nfev)
+omega   N = 8             N = 12            N = 16            N = 24
+    2   4.63e-03 ( 284)  2.53e-03 ( 674)  1.87e-03 (1250)  9.26e-04 (2828)
+   20   4.35e-03 ( 296)  2.42e-03 ( 668)  1.80e-03 (1214)  9.00e-04 (2792)
+  100   4.31e-03 ( 356)  2.40e-03 ( 620)  1.71e-03 (1178)  8.75e-04 (2798)
+suhu khatulistiwa: terpanas, terdingin, dan keterlambatan
+omega   simulasi N = 24            solusi berulang
+    2   0.579  0.092    11.1      0.581  0.092    11.1
+   20   0.415  0.166    41.6      0.416  0.166    41.8
+  100   0.336  0.225    43.3      0.337  0.225    44.4

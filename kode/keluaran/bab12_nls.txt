@@ -1,0 +1,12 @@
+soliton eta = 1.0, c = 1.0, L = 12 pi, t = 0..10
+teori: norma 2.000000, momentum 2.000000, Hamiltonian 0.666667
+   N   galat      orde   nfev    |dn|     |dp|     |dh|
+ 200  1.45e-01          3767  4.2e-15  1.1e-03  4.9e-14
+ 400  3.57e-02  2.03   16331  3.3e-15  6.5e-05  3.7e-14
+ 800  8.87e-03  2.01   62147  4.0e-15  4.0e-06  4.5e-13
+1600  2.21e-03  2.00  235991  3.3e-15  2.5e-07  5.1e-12
+N = 1600, t = 0: n, p, h = [2.       1.99963  0.666506]
+N = 400, perubahan norma dan h pada t = 0..10 vs rtol
+  rtol 1e-04: nfev  4598, |dn| 8.5e-13, |dh| 1.9e-10
+  rtol 1e-06: nfev  4622, |dn| 5.1e-14, |dh| 9.3e-12
+  rtol 1e-08: nfev  9086, |dn| 1.6e-14, |dh| 3.8e-12

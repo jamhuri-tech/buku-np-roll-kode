@@ -1,0 +1,20 @@
+k dx = pi/4 (8 titik per gelombang):
+  sentral 2: c*/c = 0.9003, laju redam dx/c = 0.0000
+  sentral 4: c*/c = 0.9882, laju redam dx/c = 0.0000
+  upwind 1 : c*/c = 0.9003, laju redam dx/c = 0.2929
+  upwind 2 : c*/c = 1.1640, laju redam dx/c = 0.0858
+  upwind 3 : c*/c = 0.9882, laju redam dx/c = 0.0286
+galat maks Gauss di t = t_akhir (u0 periodik, kembali ke tempat):
+  skema      N=100     N=200     N=400   orde(200-400)
+  sentral 2 3.02e-01  9.52e-02  2.35e-02    2.02
+  sentral 4 1.20e-02  7.67e-04  4.81e-05    4.00
+  upwind 1  6.67e-01  5.53e-01  4.23e-01    0.39
+  upwind 2  3.67e-01  1.68e-01  4.69e-02    1.84
+  upwind 3  5.76e-02  9.41e-03  1.24e-03    2.93
+tangga, N = 200, t = t_akhir:
+  skema      galat L1   min u    max u
+  sentral 2  1.2319   -0.3611   1.3962
+  sentral 4  0.7390   -0.2062   1.2547
+  upwind 1   1.5936    0.0004   0.8599
+  upwind 2   0.8681   -0.2207   1.2241
+  upwind 3   0.2898   -0.0606   1.0606

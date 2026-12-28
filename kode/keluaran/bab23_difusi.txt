@@ -1,0 +1,18 @@
+jari-jari spektral dikali dth^2
+   N   penuh       16/dph^2    disaring
+   8      107.07      103.75      6.34
+  16      418.34      415.01      6.36
+  32     1663.38     1660.05         -
+  64     6643.52     6640.19         -
+titik panas, t = 0.05 sampai 0.15: galat maksimum (nfev)
+   N   pusat di    BDF         RK45                RK45 + saringan    FFT
+  16   kutub      2.18e-02   2.18e-02 (  74)    2.18e-02 (  74)   2.18e-02
+  16   45 der.    8.77e-03   8.77e-03 (2270)    8.02e-03 ( 116)   8.77e-03
+  16   ekuator    1.12e-02   1.12e-02 (2252)    1.10e-02 ( 104)   1.12e-02
+  32   kutub      5.35e-03         -            5.35e-03 (  80)   5.35e-03
+  32   45 der.    2.15e-03         -            2.13e-03 ( 164)   2.15e-03
+  32   ekuator    2.82e-03         -            2.82e-03 ( 164)   2.82e-03
+  64   kutub      1.33e-03         -            1.33e-03 ( 308)   1.33e-03
+  64   45 der.    5.32e-04         -            5.31e-04 ( 524)   5.32e-04
+  64   ekuator    7.06e-04         -            7.05e-04 ( 572)   7.05e-04
+kalor, N = 64: saringan -1e-16, FFT 2e-14

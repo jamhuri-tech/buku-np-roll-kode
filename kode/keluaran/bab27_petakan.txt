@@ -1,0 +1,13 @@
+eps = 1e-3: galat maksimum
+    N   seragam  orde   berpetakan  orde   dx terkecil
+   32   1.5e+01   nan    7.0e-03    nan    2.4e-04
+   64   6.8e+00  1.13    1.6e-03   2.13    1.1e-04
+  128   2.9e+00  1.22    3.8e-04   2.06    5.5e-05
+  256   1.1e+00  1.42    9.3e-05   2.03    2.7e-05
+  512   3.5e-01  1.63    2.3e-05   2.02    1.4e-05
+N = 64, lapisan makin tipis
+  eps = 1e-01   seragam 3.0e-03   berpetakan 1.8e-04
+  eps = 1e-02   seragam 2.4e-01   berpetakan 6.9e-04
+  eps = 1e-03   seragam 6.8e+00   berpetakan 1.6e-03
+  eps = 1e-04   seragam 9.5e+01   berpetakan 2.9e-03
+  eps = 1e-05   seragam 8.7e+02   berpetakan 4.7e-03

@@ -1,0 +1,12 @@
+tunak tercapai pada t = 7.078; laju mode lambat 1.98664 (kontinu 1.98696)
+galat terhadap solusi tunak eksak: 9.605e-05
+uji orde keadaan tunak:
+  N =  25: galat 3.820e-04
+  N =  50: galat 9.605e-05
+  N = 100: galat 2.440e-05
+  N = 200: galat 6.477e-06
+r_c = D pi^2 / L^2 = 0.98696
+  r/r_c   laju terukur   r - lambda_1 (diskret)
+   0.8   -0.197067      -0.197067
+   1.0   +0.000325      +0.000325
+   1.2   +0.197717      +0.197717

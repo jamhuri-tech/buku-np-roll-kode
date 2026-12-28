@@ -1,0 +1,11 @@
+radius spektral dikali dr^2
+   N   Nt    penuh       16/dt^2     disaring
+  16   32      417.02      415.01      6.35
+  32   64     1662.05     1660.05      6.36
+  64  128     6642.19     6640.19         -
+u_t = lap u sampai t = 0.02, lima mode: galat dan nfev
+   N   BDF              RK45               RK45 + saringan   FFT + mode
+  16   9.94e-03 (    84) 9.94e-03 (  4388) 9.93e-03 (    86)  9.94e-03
+  32   2.50e-03 (    88) 2.50e-03 ( 71780) 2.50e-03 (   266)  2.50e-03
+  64   6.26e-04 (    86)        -           6.26e-04 (  1082)  6.26e-04
+pulsa Gauss: |u - saring(u)| maksimum 1.4e-03 (N = 32), 3.3e-04 (N = 64)

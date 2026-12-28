@@ -1,0 +1,25 @@
+Laplacian r^2, seharusnya 6:
+  rata=False  8.0000  6.2222  6.0800  6.0408  6.0247
+  rata=True   6.0000  6.0000  6.0000  6.0000  6.0000
+-lap u = 6, u = 0 di r = 1: galat maksimum u
+   N   r_i^2       orde   rata-rata   orde   v = r u     orde
+  10   1.19e-02     -    2.50e-03     -    7.50e-03     - 
+  20   3.84e-03   1.63   6.25e-04   2.00   1.88e-03   2.00
+  40   1.18e-03   1.71   1.56e-04   2.00   4.69e-04   2.00
+  80   3.48e-04   1.76   3.91e-05   2.00   1.17e-04   2.00
+ 160   1.01e-04   1.79   9.77e-06   2.00   2.93e-05   2.00
+u_t = lap u dari u = 1, t = 0.1: galat maksimum
+           u langsung                v = r u
+   N   Dirichlet   beta = 2     Dirichlet   beta = 2
+  10   2.02e-03    2.79e-03     5.72e-03    2.29e-03
+  20   5.06e-04    7.11e-04     1.44e-03    5.80e-04
+  40   1.27e-04    1.79e-04     3.60e-04    1.45e-04
+  80   3.16e-05    4.47e-05     9.00e-05    3.63e-05
+pusat mencapai 70 derajat: t = 0.1867 (deret 0.1866)
+jari-jari (cm)  waktu (menit)
+     1.8           7.2
+     2.0           8.9
+     2.2          10.8
+     2.4          12.8
+kalor awal / (4 pi / 3) - 1 = 2e-16; kalor yang sudah masuk 90 persen
+suhu rata-rata saat itu 91 derajat

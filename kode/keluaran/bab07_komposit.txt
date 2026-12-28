@@ -1,0 +1,12 @@
+200 mode; tiga laju terkecil mu = p^2: [ 2.85124 10.1983  18.99403]
+galat maks pada t = [0.02, 0.1, 0.5, 4.0]
+  N =  50, harmonik : 1.36e-03  1.13e-03  2.47e-04  8.34e-08
+  N =  50, aritmetik: 8.07e-03  2.34e-02  1.52e-02  9.60e-03
+  N = 100, harmonik : 4.28e-04  2.81e-04  6.18e-05  2.08e-08
+  N = 100, aritmetik: 4.81e-03  1.21e-02  7.62e-03  4.82e-03
+  N = 200, harmonik : 1.18e-04  7.04e-05  1.55e-05  5.28e-09
+  N = 200, aritmetik: 2.61e-03  6.18e-03  3.82e-03  2.41e-03
+  N = 400, harmonik : 3.08e-05  1.76e-05  3.86e-06  1.39e-09
+  N = 400, aritmetik: 1.36e-03  3.12e-03  1.91e-03  1.21e-03
+orde harmonik  (t = 0.1): [2.01 2.   2.  ]
+orde aritmetik (t = 0.1): [0.95 0.97 0.99]

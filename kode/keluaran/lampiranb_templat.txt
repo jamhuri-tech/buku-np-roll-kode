@@ -1,0 +1,8 @@
+N =  50   langkah  382   t tiba = 12.032464
+N = 100   langkah  424   t tiba = 12.076450
+N = 200   langkah  455   t tiba = 12.087766
+N = 400   langkah  478   t tiba = 12.090617
+orde: [1.96 1.99]
+ekstrapolasi: 12.091567
+rtol 1e-10: 12.090617
+u di x = 10 pada t = 4, 5, 6: [0.0068 0.0484 0.1775]

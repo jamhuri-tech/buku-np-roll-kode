@@ -1,0 +1,17 @@
+kotak: integral u pada N 16 32 64 128 256
+    0.570723  0.564424  0.562838  0.562441  0.562341   acuan 0.562308
+ 16- 64  p 1.99  batas 0.562304  GCI 6.7e-04 (p = 2: 6.6e-04)  galat 5.3e-04
+ 32-128  p 2.00  batas 0.562308  GCI 1.7e-04 (p = 2: 1.7e-04)  galat 1.3e-04
+ 64-256  p 2.00  batas 0.562308  GCI 4.1e-05 (p = 2: 4.1e-05)  galat 3.3e-05
+L: integral u pada N 16 32 64 128 256
+    0.223502  0.216842  0.214925  0.214350  0.214169   acuan 0.214076
+ 16- 64  p 1.80  batas 0.214149  GCI 9.7e-04 (p = 2: 8.0e-04)  galat 8.5e-04
+ 32-128  p 1.74  batas 0.214104  GCI 3.1e-04 (p = 2: 2.4e-04)  galat 2.7e-04
+ 64-256  p 1.67  batas 0.214086  GCI 1.0e-04 (p = 2: 7.5e-05)  galat 9.3e-05
+  acuan dari empat grid lain: 0.214077
+L dengan dinding di 1.13: integral u pada N 16 32 64 128
+    0.291687  0.284361  0.282214  0.281558   acuan 0.284074
+ 16- 64  p 1.77  batas 0.281325  GCI 1.1e-03 (p = 2: 8.9e-04)  galat 1.9e-03
+ 32-128  p 1.71  batas 0.281269  GCI 3.6e-04 (p = 2: 2.7e-04)  galat 2.5e-03
+  letak dinding di grid: 1.1250 1.1250 1.1250 1.1250 1.1328
+  N = 256: 0.285694

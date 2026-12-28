@@ -1,0 +1,16 @@
+galat maks terhadap J(psi, w) eksak
+   N         j1        j2        j3   arakawa
+  32   5.13e-01  6.41e-01  6.45e-01  6.00e-01
+  64   1.33e-01  1.66e-01  1.67e-01  1.55e-01
+ 128   3.43e-02  4.24e-02  4.22e-02  3.92e-02
+identitas jumlah untuk p, w acak, N = 32 (relatif)
+  j1       jumlah J  0.0e+00   psi J  9.4e-03   w J  6.9e-04
+  j2       jumlah J  9.2e-18   psi J -9.5e-03   w J  1.3e-17
+  j3       jumlah J  1.1e-17   psi J  2.0e-18   w J -6.9e-04
+  arakawa  jumlah J  5.2e-18   psi J  3.6e-18   w J  1.3e-17
+Euler, N = 64, t = 20: perubahan relatif
+  skema      energi     enstrofi   maks |w|/awal  nfev
+  j1         2.9e+00    5.7e+01      31.70      4325  berhenti t = 9.5
+  j2        -9.2e-02   -6.0e-09       1.10      6725
+  j3        -1.2e-09    1.1e+01       4.64      8945
+  arakawa   -3.5e-10   -5.3e-09       1.12      7169

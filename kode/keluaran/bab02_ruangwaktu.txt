@@ -1,0 +1,4 @@
+bentuk sol.y  : (200, 201) (200, 301)
+panas: massa awal 1.9496855461, akhir 1.9496855461
+transport: galat pada t = 15 adalah 2.60e-02
+figure.figsize: [4.843, 2.3]

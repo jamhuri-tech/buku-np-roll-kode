@@ -1,0 +1,16 @@
+cek matriks_roll: True
+operator    maks |lambda|  rumus       selisih himpunan
+difusi         40.9600     40.9600  4.3e-14
+sentral        32.0000     32.0000  8.5e-14
+upwind         64.0000     64.0000  9.5e-14
+Dirichlet      40.8614     40.8614  1.1e-13
+metode   batas real  batas imajiner
+RK23         2.513      1.732
+RK45         3.307      0.997
+DOP853       6.394      5.960
+Euler, difusi: dt_maks = dx^2/(2D) = 4.8828e-02
+Euler, upwind: dt_maks = dx/|c|    = 3.1250e-02
+difusi: lambda_maks = 40.96
+  RK23    dt_maks = 6.1348e-02  (= 0.628 dx^2/D)
+  RK45    dt_maks = 8.0728e-02  (= 0.827 dx^2/D)
+  DOP853  dt_maks = 1.5610e-01  (= 1.598 dx^2/D)

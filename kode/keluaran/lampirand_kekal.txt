@@ -1,0 +1,6 @@
+limiter     L1, N = 100   N = 200    orde   ubah massa
+tanpa       8.68e-02      4.37e-02   0.99   2e-15
+minmod      5.49e-03      1.50e-03   1.88   9e-16
+van_leer    2.29e-03      5.62e-04   2.03   9e-16
+flux tunak, rata-rata harmonik: 0.19231   (eksak 0.19231)
+flux tunak, rata-rata aritmetik: 0.20293   (eksak 0.19231)

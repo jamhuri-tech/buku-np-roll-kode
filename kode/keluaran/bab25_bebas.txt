@@ -1,0 +1,18 @@
+galat maks data di sisi x = l, h = 0.05
+data batas    l = 1      l = 2      l = 3     laju (2 ke 3)
+u = 0       1.67e-01   5.92e-02   3.49e-02    l^-1.30
+monopol     8.81e-02   1.96e-02   8.45e-03    l^-2.07
++ dipol     1.69e-02   1.66e-03   4.58e-04    l^-3.17
++ kuadrupol 7.04e-03   3.79e-04   7.20e-05    l^-4.10
+galat maks di seluruh kubus l = 1
+   N   u = 0        monopol      + dipol      + kuadrupol  eksak
+  20   1.55e-01     7.82e-02     1.55e-02     1.60e-02     1.62e-02   
+  40   1.61e-01     8.30e-02     1.56e-02     6.46e-03     4.47e-03   
+  80   1.64e-01     8.55e-02     1.62e-02     6.72e-03     1.14e-03   
+ 120   1.65e-01     8.63e-02     1.65e-02     6.82e-03     5.09e-04   
+energi satu awan 0.149817, teori 0.149656
+jarak   energi antarmuatan   teori         1/(4 pi d)
+ 0.2       0.260513         0.260306      0.397887
+ 0.4       0.187199         0.187137      0.198944
+ 0.8       0.099406         0.099456      0.099472
+ 1.2       0.065918         0.066315      0.066315

@@ -1,0 +1,21 @@
+k_efektif / k terhadap deret Rayleigh
+   a     N   galat tangga  galat terpotong
+  0.2    16    -2.28e-02     1.59e-03
+  0.2    32    -6.93e-03     5.03e-04
+  0.2    64    -1.20e-02     1.57e-04
+  0.2   128    -4.21e-03     3.87e-05
+        acuan 0.776714
+  0.3    16    -5.40e-02     2.24e-03
+  0.3    32    -1.62e-02     5.50e-04
+  0.3    64    -9.00e-03     9.21e-05
+  0.3   128    -3.91e-03     2.87e-05
+        acuan 0.558485
+  0.4    16    -1.51e-03     1.04e-03
+  0.4    32    -2.76e-02     3.19e-04
+  0.4    64    -9.04e-03     7.67e-05
+  0.4   128    -3.24e-03     1.31e-05
+        acuan 0.322095
+difusi di sela silinder, a = 0.4, N = 20, nfev = 388
+  bagian ruang terbuka 0.4970 (eksak 0.4973)
+  perubahan massa relatif 7e-15
+  D semu dari ragam 0.64669, dari petak 0.64888, Rayleigh 0.64763

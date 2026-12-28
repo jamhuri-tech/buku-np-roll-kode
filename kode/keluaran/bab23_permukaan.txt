@@ -1,0 +1,15 @@
+beda isi ghost: seberang: 0e+00, cermin: 0e+00, 1000000.0: 0e+00
+matriks vs np.roll: 1e-13, W A simetris: 9e-16
+np.sin(np.pi) = 1.2e-16
+nilai eigen terkecil W^(1/2) A W^(-1/2): galat relatif maksimum
+   N    l = 1             l = 2             l = 3
+   8   3.18e-02 (  - )   8.09e-02 (  - )   1.51e-01 (  - )
+  16   8.01e-03 (1.99)   2.07e-02 (1.97)   3.95e-02 (1.93)
+  32   2.01e-03 (2.00)   5.21e-03 (1.99)   1.00e-02 (1.98)
+  64   5.02e-04 (2.00)   1.30e-03 (2.00)   2.51e-03 (2.00)
+sisa lokal lap Y + l (l + 1) Y: nilai maksimum
+   N    Y_1^0      Y_1^1      Y_2^1      Y_3^2
+  16   1.60e-02   4.76e-02   4.69e-01   3.84e-01
+  32   4.01e-03   2.44e-02   2.43e-01   9.89e-02
+  64   1.00e-03   1.22e-02   1.22e-01   2.50e-02
+ 128   2.51e-04   6.13e-03   6.13e-02   6.26e-03
